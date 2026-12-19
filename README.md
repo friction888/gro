@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/logo.svg" width="420" alt="gro"></p>
 
-<h3 align="center">A start page that grows with you</h3>
+<h3 align="center">Dashboard and bookmark manager in one, with a creative studio inside</h3>
 
 <p align="center">
 <a href="https://github.com/friction888/gro/releases"><img src="https://img.shields.io/github/v/release/friction888/gro?label=release" alt="Release"></a>
@@ -13,17 +13,24 @@
 
 ![A gro dashboard: bookmarks, weather, calendar, a to-do list, YouTube and News](docs/screenshots/home.webp)
 
-gro (Swedish for "grow") is a self-hosted, local-first dashboard: a full-width grid of square tiles where everything is a **module**. Bookmarks, notes, clocks, calendars, the state of your home server, creative tools and modules you write yourself all sit on the same grid. Made to be the browser's start page.
+**gro** (Swedish for "grow") is your browser's start page, your bookmarks, your home lab and a little creative studio, all on one grid you arrange yourself.
+
+- **A dashboard and a bookmark manager in one.** Your bookmarks live right on the grid among clocks, calendars, notes and news, with real icons, in folders that open as dashboards of their own. Save any page from the browser with one right-click.
+- **A creative studio built in.** Sketch, pixel art and posters in **draw**, animation in **motion**, storyboards and comics in **story**, colour palettes in **palette**, a pinboard for ideas in **board**. No other app to open, and what you make can become a bookmark icon or a tile.
+- **Everything is a module**, and it looks the way you want: about 50 kinds, set up with a form, on tiles of any size and shape, in your own colours, fonts and themes. An LED sign, a split-flap board or a neon sign for a greeting, if you like.
+- **And so much more:** your home server at a glance, YouTube, Spotify, an AI to ask, a QR code to your phone, files sent over your own network, and modules you write yourself.
+
+It runs on your own computer or home server, in one Docker container, with everything in one file. No account, no cloud, no tracking.
 
 ## ✨ Features
 
+- 🔖 **Bookmarks on the dashboard:** real icons, folders that open as dashboards, a browser extension to save any page, and search across everything.
+- ✏️ **A creative studio:** draw, motion (animation), story, palette, board and style.
 - 🧩 **Everything is a module:** about 50 kinds, each set up with a form, no YAML and no code.
 - 🖱️ **Drag, resize and group** on a grid of square tiles; drop a module onto another to make a group or a folder.
 - 🗂️ **Several dashboards,** each with its own look, switched in an instant (Alt+1 … Alt+9).
 - 🎨 **Themes and palettes:** colours, fonts, corners, a background picture; text always stays readable.
 - 🏠 **Your home lab at a glance:** Docker, Pi-hole, Home Assistant, Uptime Kuma, backups and more.
-- ✏️ **Creative tools built in:** draw, motion (animation), story, palette, board and style.
-- 🔖 **Bookmarks with real icons,** a browser extension to save any page, and search across everything.
 - 💻 **Your own modules** in HTML, CSS and JavaScript or TypeScript, shared as a file.
 - 📱 **Desktop, tablet and phone,** touch and keyboard.
 - 🔒 **Local-first:** one SQLite file on your own machine, no account, no tracking; snapshots and a backup file.
