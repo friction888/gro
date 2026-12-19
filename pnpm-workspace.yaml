@@ -1,0 +1,7 @@
+allowBuilds:
+  better-sqlite3: true
+  esbuild: true
+# Patched versions of packages that come inside others (Dependabot, 2026-10-22).
+overrides:
+  source-map-js: ^1.2.2
+  cookie: ^2.0.1

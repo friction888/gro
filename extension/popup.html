@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<style>
+			body { margin: 0; width: 240px; padding: 8px; font: 13px system-ui, sans-serif; color: #ebe4da; background: #2b2a2a; }
+			h1 { margin: 4px 6px 8px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.6; }
+			button { all: unset; box-sizing: border-box; display: block; width: 100%; padding: 7px 10px; border-radius: 6px; cursor: pointer; }
+			button:hover, button:focus-visible { background: rgb(255 255 255 / 0.1); }
+			p { margin: 6px; }
+			label { display: block; margin: 6px; opacity: 0.8; }
+			input { box-sizing: border-box; width: calc(100% - 12px); margin: 0 6px 8px; padding: 6px 8px; border: 0; border-radius: 6px; font: inherit; color: inherit; background: rgb(255 255 255 / 0.1); }
+			.go { text-align: center; background: rgb(255 255 255 / 0.16); }
+			.small { margin-top: 4px; font-size: 11px; opacity: 0.6; }
+		</style>
+	</head>
+	<body>
+		<h1>Save to gro</h1>
+		<div id="list"><p>…</p></div>
+		<div id="foot"></div>
+		<script type="module" src="popup.js"></script>
+	</body>
+</html>

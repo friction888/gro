@@ -1,0 +1,15 @@
+{
+	"manifest_version": 3,
+	"name": "gro",
+	"version": "1.3",
+	"description": "Save the page you are on to your gro dashboard, into any of its folders.",
+	"permissions": ["contextMenus", "activeTab", "alarms", "storage"],
+	"host_permissions": ["__GRO__/*"],
+	"optional_host_permissions": ["http://*/*", "https://*/*"],
+	"background": { "service_worker": "background.js", "scripts": ["background.js"], "type": "module" },
+	"icons": { "16": "icon-16.png", "32": "icon-32.png", "48": "icon-48.png", "128": "icon-128.png" },
+	"action": { "default_title": "Save to gro", "default_popup": "popup.html", "default_icon": { "16": "icon-16.png", "32": "icon-32.png" } },
+	"browser_specific_settings": {
+		"gecko": { "id": "gro@friction888.github.io", "strict_min_version": "128.0", "data_collection_permissions": { "required": ["none"] } }
+	}
+}

@@ -1,0 +1,51 @@
+# Releases as ready-made images (owner, 2026-11-18): a version tag (`v0.2.0`, the same as package.json's version)
+# builds gro's Docker image and publishes it to ghcr.io/friction888/gro, tagged with the version and `latest`, and
+# makes a GitHub release (its notes: the commits since the last version), which Settings → About's Check for update reads.
+# Releasing: set "version" in package.json, commit, then `git tag v0.2.0 && git push origin v0.2.0`.
+name: release
+on:
+  push:
+    tags: ['v*.*.*']
+permissions:
+  contents: write
+  packages: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # every commit and tag, for the release notes
+      - name: The tag matches package.json
+        run: test "${GITHUB_REF_NAME}" = "v$(node -p 'require("./package.json").version')"
+      - uses: docker/setup-qemu-action@v3
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      # Intel/AMD computers and ARM ones (a Raspberry Pi, Apple silicon).
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64,linux/arm64
+          push: true
+          tags: |
+            ghcr.io/${{ github.repository }}:${{ github.ref_name }}
+            ghcr.io/${{ github.repository }}:latest
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+      # The notes are the commits since the last version, one line each (gro is committed to directly, without pull
+      # requests, so GitHub's own generated notes would be empty).
+      - name: GitHub release
+        run: |
+          prev=$(git describe --tags --abbrev=0 HEAD^ 2>/dev/null || true)
+          if [ -n "$prev" ]; then
+            git log --no-merges --pretty='- %s' "$prev..HEAD" > notes.md
+          else
+            echo "The first release of gro: a self-hosted, local-first dashboard where everything is a module. How to install it: the README." > notes.md
+          fi
+          gh release create "$GITHUB_REF_NAME" --title "gro ${GITHUB_REF_NAME#v}" --notes-file notes.md
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

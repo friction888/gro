@@ -1,0 +1,1672 @@
+{
+	"show": "icon",
+	"schemaVersion": 5,
+	"settings": {
+		"notePaper": "palette",
+		"autoSnapshots": "weekly",
+		"palettes": [],
+		"goo": 7
+	},
+	"modules": [
+		{
+			"id": "1eaabea2-df66-48dd-b33a-c622c3b7a931",
+			"type": "module",
+			"config": {
+				"name": "Welcome to",
+				"code": {
+					"html": "",
+					"css": "",
+					"js": ""
+				},
+				"simple": {
+					"template": "header",
+					"values": {
+						"text": "Welcome to",
+						"sizeMode": "fixed",
+						"textSize": 58,
+						"align": "center",
+						"weight": "bold",
+						"textColour": "primary2",
+						"font": "JetBrains Mono"
+					}
+				},
+				"edited": false
+			},
+			"look": {
+				"background": "none",
+				"solid": 100
+			}
+		},
+		{
+			"id": "f8a12d7c-6e8a-411a-82aa-f628bc4f4467",
+			"type": "module",
+			"config": {
+				"name": "Dashboard/bookmark manager\nwhere everything is a module.\nDrag, resize and group them however you want.\nClick + or draw a square to add a new module.\nRight-click anywhere for more.",
+				"code": {
+					"html": "",
+					"css": "",
+					"js": ""
+				},
+				"simple": {
+					"template": "header",
+					"values": {
+						"text": "Dashboard/bookmark manager\nwhere everything is a module.\nDrag, resize and group them however you want.\nClick + or draw a square to add a new module.\nRight-click anywhere for more.",
+						"textSize": 18,
+						"align": "center",
+						"wrap": true,
+						"weight": "regular",
+						"font": "JetBrains Mono"
+					}
+				},
+				"edited": false
+			},
+			"look": {
+				"background": "none",
+				"solid": 100
+			}
+		},
+		{
+			"id": "5ee42f30-9911-4eda-9fe2-ec0549339f2c",
+			"type": "module",
+			"config": {
+				"name": "",
+				"code": {
+					"html": "",
+					"css": "",
+					"js": ""
+				},
+				"simple": {
+					"template": "picture",
+					"values": {
+						"face": "logo",
+						"fit": "fit",
+						"iconSize": 100,
+						"iconColour": "secondary"
+					}
+				},
+				"edited": false
+			},
+			"look": {
+				"background": "none",
+				"solid": 100
+			}
+		},
+		{
+			"id": "65772eed-bc6c-4756-8bb7-3f74030619ba",
+			"type": "module",
+			"config": {
+				"name": "?",
+				"code": {
+					"html": "",
+					"css": "",
+					"js": ""
+				},
+				"simple": {
+					"template": "picture",
+					"values": {
+						"face": "icon",
+						"iconSource": "icon",
+						"iconName": "phosphor:question-mark:regular",
+						"iconMono": true,
+						"iconPicture": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSJjdXJyZW50Q29sb3IiPjxwYXRoIGQ9Ik0xOTIsOTZjMCwyOC41MS0yNC40Nyw1Mi4xMS01Niw1NS41NlYxNjBhOCw4LDAsMCwxLTE2LDBWMTQ0YTgsOCwwLDAsMSw4LThjMjYuNDcsMCw0OC0xNy45NCw0OC00MHMtMjEuNTMtNDAtNDgtNDBTODAsNzMuOTQsODAsOTZhOCw4LDAsMCwxLTE2LDBjMC0zMC44OCwyOC43MS01Niw2NC01NlMxOTIsNjUuMTIsMTkyLDk2Wm0tNjQsOTZhMTYsMTYsMCwxLDAsMTYsMTZBMTYsMTYsMCwwLDAsMTI4LDE5MloiLz48L3N2Zz4=",
+						"iconSize": 80,
+						"iconColour": "secondary3",
+						"click": "open",
+						"win": "folder:start:dde52e57-59fe-4ca6-a3e5-019865c124c8",
+						"shortcut": "g"
+					}
+				},
+				"edited": false
+			},
+			"look": {
+				"radius": "circle",
+				"solid": 100
+			}
+		},
+		{
+			"id": "4db19317-6857-4689-85c1-4d18bbfdc1d4",
+			"type": "module",
+			"config": {
+				"name": "+",
+				"code": {
+					"html": "",
+					"css": "",
+					"js": ""
+				},
+				"simple": {
+					"template": "picture",
+					"values": {
+						"face": "icon",
+						"iconSource": "icon",
+						"iconName": "phosphor:plus:regular",
+						"iconMono": true,
+						"iconPicture": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSJjdXJyZW50Q29sb3IiPjxwYXRoIGQ9Ik0yMjQsMTI4YTgsOCwwLDAsMS04LDhIMTM2djgwYTgsOCwwLDAsMS0xNiwwVjEzNkg0MGE4LDgsMCwwLDEsMC0xNmg4MFY0MGE4LDgsMCwwLDEsMTYsMHY4MGg4MEE4LDgsMCwwLDEsMjI0LDEyOFoiLz48L3N2Zz4=",
+						"iconSize": 100,
+						"iconColour": "secondary3",
+						"click": "open",
+						"win": "new"
+					}
+				},
+				"edited": false
+			},
+			"look": {
+				"radius": "circle",
+				"solid": 100
+			}
+		},
+		{
+			"id": "dde52e57-59fe-4ca6-a3e5-019865c124c8",
+			"type": "folder",
+			"config": {
+				"title": "Guides&Tips",
+				"cover": {
+					"show": "icons",
+					"iconShape": "round",
+					"iconSource": "icon",
+					"iconName": "",
+					"iconMono": false,
+					"iconPicture": "",
+					"iconColour": "",
+					"iconSize": 78,
+					"showName": false,
+					"namePlace": "below",
+					"nameAlign": "center",
+					"nameSize": 16,
+					"nameColour": "",
+					"windowName": false
+				},
+				"modules": [
+					{
+						"id": "c61c0e22-b2fc-4add-b5bb-fe4a849e8417",
+						"type": "module",
+						"config": {
+							"name": "ADD A MODULE\nRight-click an empty spot → New module.\nOr drag out a rectangle on an empty spot: the module gets that size.\nOn an empty dashboard or folder, click the + in the middle.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "ADD A MODULE\nRight-click an empty spot → New module.\nOr drag out a rectangle on an empty spot: the module gets that size.\nOn an empty dashboard or folder, click the + in the middle.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "807b63f7-27d6-4a8a-b740-67d91023fc81",
+						"type": "module",
+						"config": {
+							"name": "Guides",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "Guides",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"align": "center",
+									"valign": "bottom",
+									"case": "upper"
+								}
+							},
+							"edited": false
+						},
+						"look": {
+							"background": "none"
+						}
+					},
+					{
+						"id": "0b71dc13-2aae-47db-af1b-84321e32457a",
+						"type": "module",
+						"config": {
+							"name": "",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "picture",
+								"values": {
+									"face": "logo",
+									"logo": "icon"
+								}
+							},
+							"edited": false
+						},
+						"look": {
+							"background": "none"
+						}
+					},
+					{
+						"id": "bcbe0a12-d73b-4819-80af-42f7230e12f9",
+						"type": "module",
+						"config": {
+							"name": "MOVE AND RESIZE\nDrag a module by its edge to move it.\nDrag the dot in its bottom-right corner to resize it.\nCtrl+Z undoes a move, a resize or a delete.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "MOVE AND RESIZE\nDrag a module by its edge to move it.\nDrag the dot in its bottom-right corner to resize it.\nCtrl+Z undoes a move, a resize or a delete.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "8c153a40-2214-47d6-a1b7-2d1008d6062c",
+						"type": "module",
+						"config": {
+							"name": "EDIT A MODULE\nRight-click a module → Edit: its name, what it shows, its colours and tile.\nNothing changes until you press Save.\nRight-click also: Duplicate, Move to another dashboard, Delete.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "EDIT A MODULE\nRight-click a module → Edit: its name, what it shows, its colours and tile.\nNothing changes until you press Save.\nRight-click also: Duplicate, Move to another dashboard, Delete.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "7ea4df2e-056c-4f33-980e-a875fe756bf2",
+						"type": "module",
+						"config": {
+							"name": "GROUPS\nDrag a module against the side of another and wait a moment: they join into a group.\nA group moves as one.\nRight-click a module in it → Edit group: name, colours and corners for all of them at once.\nHold a module still for half a second to pull it out of its group.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "GROUPS\nDrag a module against the side of another and wait a moment: they join into a group.\nA group moves as one.\nRight-click a module in it → Edit group: name, colours and corners for all of them at once.\nHold a module still for half a second to pull it out of its group.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "3d68b204-0e41-4681-b0bb-6ce615d1a329",
+						"type": "module",
+						"config": {
+							"name": "FOLDERS\nDrop a module onto the middle of another and wait a moment: both go into a new folder.\nClick a folder to open it. Drag a module out of the window to take it back out.\nA folder can be hidden (its Edit) and opened from Settings → Folders.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "FOLDERS\nDrop a module onto the middle of another and wait a moment: both go into a new folder.\nClick a folder to open it. Drag a module out of the window to take it back out.\nA folder can be hidden (its Edit) and opened from Settings → Folders.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "5e983161-d392-4a11-8eec-f67e21b764a6",
+						"type": "module",
+						"config": {
+							"name": "SETTINGS\nRight-click an empty spot → Settings.\nThemes, colours, background picture, text size, tile corners and gaps,\nconnections to your own services, and snapshots.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "SETTINGS\nRight-click an empty spot → Settings.\nThemes, colours, background picture, text size, tile corners and gaps,\nconnections to your own services, and snapshots.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "e6bfafe0-d1ad-4f6a-85e8-b973c4b6efae",
+						"type": "module",
+						"config": {
+							"name": "DASHBOARDS\nAdd a Dashboards module to switch between dashboards.\nAlt+1 … Alt+9 jumps straight to one.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "DASHBOARDS\nAdd a Dashboards module to switch between dashboards.\nAlt+1 … Alt+9 jumps straight to one.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "5f2098fd-9269-4bc3-8e5d-d08978169f9c",
+						"type": "module",
+						"config": {
+							"name": "SAFE KEEPING\ngro saves everything as you go.\nSettings → Snapshots: save the whole dashboard and go back to it later.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "SAFE KEEPING\ngro saves everything as you go.\nSettings → Snapshots: save the whole dashboard and go back to it later.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "f7f92f10-0687-4342-90a2-1d459f1a8044",
+						"type": "module",
+						"config": {
+							"name": "SHORTCUTS\nCtrl+Z  Undo\nCtrl+Shift+Z or Ctrl+Y  Redo\nEsc  Close a window or menu\nArrow keys  Move the selected module (Shift: resize)",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "SHORTCUTS\nCtrl+Z  Undo\nCtrl+Shift+Z or Ctrl+Y  Redo\nEsc  Close a window or menu\nArrow keys  Move the selected module (Shift: resize)",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "9604f7b4-4a6c-45a5-b9c1-47d02144fbe2",
+						"type": "module",
+						"config": {
+							"name": "ON A PHONE OR TABLET\nHold a module still to pick it up, then drag.\nHold on an empty spot to open the menu.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "ON A PHONE OR TABLET\nHold a module still to pick it up, then drag.\nHold on an empty spot to open the menu.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "cc01fec0-a427-4374-af75-67254754b4f8",
+						"type": "module",
+						"config": {
+							"name": "gro\nSwedish for \"grow\": a start page that grows with you.\n\nIt runs on your own computer or home server, not in the cloud. There's no account and no tracking, and your dashboards, notes and pictures never leave your own machine. gro only goes out to the internet for things you ask for, like the weather, news or a bookmark's icon.\n\ngro has no login, so keep it to your own computer, your home network or Tailscale. Never open it to the internet.\n\ngro is open source under the AGPL 3.0, free for anyone to use and change. Companies that want to build it into a product of their own can get a commercial licence. Source code: github.com/friction888/gro.\n\nMade with free work by others, thank you: icons from Lucide, Phosphor, Simple Icons and Dashboard Icons; fonts through Fontsource; weather from Open-Meteo; the public address from ipwho.is; news searched on Google News; calendars read with ical.js; movies from TMDB (this product uses the TMDB API but is not endorsed or certified by TMDB), where to watch from JustWatch, scores from OMDb; articles from Wikipedia (CC BY-SA). Licences come with each package.\n\nMade by Pierre.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "gro\nSwedish for \"grow\": a start page that grows with you.\n\nIt runs on your own computer or home server, not in the cloud. There's no account and no tracking, and your dashboards, notes and pictures never leave your own machine. gro only goes out to the internet for things you ask for, like the weather, news or a bookmark's icon.\n\ngro has no login, so keep it to your own computer, your home network or Tailscale. Never open it to the internet.\n\ngro is open source under the AGPL 3.0, free for anyone to use and change. Companies that want to build it into a product of their own can get a commercial licence. Source code: github.com/friction888/gro.\n\nMade with free work by others, thank you: icons from Lucide, Phosphor, Simple Icons and Dashboard Icons; fonts through Fontsource; weather from Open-Meteo; the public address from ipwho.is; news searched on Google News; calendars read with ical.js; movies from TMDB (this product uses the TMDB API but is not endorsed or certified by TMDB), where to watch from JustWatch, scores from OMDb; articles from Wikipedia (CC BY-SA). Licences come with each package.\n\nMade by Pierre.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"align": "center",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "6e7dc175-2367-4a72-9fbd-ba3562631657",
+						"type": "module",
+						"config": {
+							"name": "gro is a dashboard and a bookmark manager in one. It's not just for people with a home server, but for anyone who wants a good starting point in their browser.\n\nEverything is a module: links, notes, clocks, news, your own services and more. Arrange them on a grid, group them, tuck them into folders and make it look the way you like. It all stays on your own computer or on you home server.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "gro is a dashboard and a bookmark manager in one. It's not just for people with a home server, but for anyone who wants a good starting point in their browser.\n\nEverything is a module: links, notes, clocks, news, your own services and more. Arrange them on a grid, group them, tuck them into folders and make it look the way you like. It all stays on your own computer or on you home server.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"align": "center",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "9da45a89-1fd1-4e49-8151-b04ea318eb12",
+						"type": "module",
+						"config": {
+							"name": "FLOATING MODULES\nBackground None makes a module sit straight on your background picture.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "FLOATING MODULES\nBackground None makes a module sit straight on your background picture.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "d057f7cd-6e1f-4b87-a4f2-1a1b61dd5b9c",
+						"type": "module",
+						"config": {
+							"name": "EMPTY SPACE IN GROUP\nUse a Text with no words to have space between modules and still have they look like the same group.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "EMPTY SPACE IN GROUP\nUse a Text with no words to have space between modules and still have they look like the same group.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "8330ef48-10c4-4776-8d4f-8f96fb1d9971",
+						"type": "module",
+						"config": {
+							"name": "A BUTTON THAT OPENS A WINDOW\nMake a folder and fill it with modules. In the folder's Edit, turn off \"Its tile on the dashboard\". Add an Icon / Logo / Pic, then On a click → Open → that folder. The icon is now a button, and the folder its window. A folder can hold another folder, so a window can open a window.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "A BUTTON THAT OPENS A WINDOW\nMake a folder and fill it with modules. In the folder's Edit, turn off \"Its tile on the dashboard\". Add an Icon / Logo / Pic, then On a click → Open → that folder. The icon is now a button, and the folder its window. A folder can hold another folder, so a window can open a window.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "821bbbae-edab-4560-9488-b180a93e43db",
+						"type": "module",
+						"config": {
+							"name": "HEADINGS IN A FOLDER\nIn a folder set to Flow, a Text starts a new row: use it as a section heading.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "HEADINGS IN A FOLDER\nIn a folder set to Flow, a Text starts a new row: use it as a section heading.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "2f06c780-7e5e-4160-801c-1857ebe047c4",
+						"type": "module",
+						"config": {
+							"name": "ONE LOOK FOR MANY\nJoin modules into a group, then Edit group: one background and corners for all of them.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "ONE LOOK FOR MANY\nJoin modules into a group, then Edit group: one background and corners for all of them.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "77e534a0-7dce-4b70-96cc-c68b68181a8c",
+						"type": "module",
+						"config": {
+							"name": "DAY AND NIGHT\nSave two themes in Settings → Themes; a Theme switch flips between them.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "DAY AND NIGHT\nSave two themes in Settings → Themes; a Theme switch flips between them.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "88279b72-a26f-4cbc-bf88-4d2ab5b2a9e4",
+						"type": "module",
+						"config": {
+							"name": "PHONE LAYOUT\nEdit → Hide on phone keeps big modules off the small screen.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "PHONE LAYOUT\nEdit → Hide on phone keeps big modules off the small screen.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "181b675b-abc0-44b0-ba06-5f1059fe670e",
+						"type": "module",
+						"config": {
+							"name": "ROUND BUTTONS\nEdit → Tile shape → Circle turns a square tile into a circle.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "ROUND BUTTONS\nEdit → Tile shape → Circle turns a square tile into a circle.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "ed210de9-9abe-4d45-8f11-15b4c2741b04",
+						"type": "module",
+						"config": {
+							"name": "KEEP IT IN PLACE\nEdit → Lock in place: it can't be moved or resized by accident.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "KEEP IT IN PLACE\nEdit → Lock in place: it can't be moved or resized by accident.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "75d81920-50ec-4c00-a424-1d22c284edba",
+						"type": "module",
+						"config": {
+							"name": "BEFORE BIG CHANGES\nTake a snapshot: Settings → Snapshots, or a Snapshot module.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "BEFORE BIG CHANGES\nTake a snapshot: Settings → Snapshots, or a Snapshot module.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "64258c9c-3b0b-49b6-b25b-41bebcfdb096",
+						"type": "module",
+						"config": {
+							"name": "YOUR OWN BUTTONS\nAn Icon / Logo / Pic can also open a site, Settings or New module, or work as Dice or Theme switcher.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "YOUR OWN BUTTONS\nAn Icon / Logo / Pic can also open a site, Settings or New module, or work as Dice or Theme switcher.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "d8d2c267-7272-47dd-8d16-3443f7f83fd3",
+						"type": "module",
+						"config": {
+							"name": "REUSE A SETUP\nRight-click → Duplicate to… copies a module or a whole group to another dashboard.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "REUSE A SETUP\nRight-click → Duplicate to… copies a module or a whole group to another dashboard.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "bff7469d-4640-4dc5-b329-ff5b141a91a2",
+						"type": "module",
+						"config": {
+							"name": "QUICK START\nNew module → Ready-made groups adds several modules at once.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "QUICK START\nNew module → Ready-made groups adds several modules at once.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "9621ff1f-10f1-4205-8eb3-d98bf1ce3f14",
+						"type": "module",
+						"config": {
+							"name": "SAVE PAGES FAST\nWith the gro extension, right-click any web page → gro bookmark, straight into a folder.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "SAVE PAGES FAST\nWith the gro extension, right-click any web page → gro bookmark, straight into a folder.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "30c93206-2975-4fa4-9ae4-7a3789c60328",
+						"type": "module",
+						"config": {
+							"name": "FIND ANYTHING\nA Search module finds modules and bookmarks, even inside folders.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "FIND ANYTHING\nA Search module finds modules and bookmarks, even inside folders.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "f031ed5f-73a0-4e18-89a9-e33641c1dd64",
+						"type": "module",
+						"config": {
+							"name": "Tools",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "Tools",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"align": "center",
+									"valign": "bottom",
+									"case": "upper"
+								}
+							},
+							"edited": false
+						},
+						"look": {
+							"background": "none"
+						}
+					},
+					{
+						"id": "b03f21f3-a0ae-46cd-9aa7-284b76ae3207",
+						"type": "module",
+						"config": {
+							"name": "",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "picture",
+								"values": {
+									"iconPicture": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhLS0gQ3JlYXRlZCB3aXRoIElua3NjYXBlIChodHRwOi8vd3d3Lmlua3NjYXBlLm9yZy8pIC0tPgoKPHN2ZwogICB3aWR0aD0iMjI0LjY5NzY1bW0iCiAgIGhlaWdodD0iNjcuNTkzMDcxbW0iCiAgIHZpZXdCb3g9IjAgMCAyMjQuNjk3NjQgNjcuNTkzMDcyIgogICB2ZXJzaW9uPSIxLjEiCiAgIGlkPSJzdmcxIgogICB4bWw6c3BhY2U9InByZXNlcnZlIgogICB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiAgIHhtbG5zOnN2Zz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxkZWZzCiAgICAgaWQ9ImRlZnMxIiAvPjxnCiAgICAgaWQ9ImxheWVyMSIKICAgICB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMjgyLjI4MTQ3LC00MTguMzMzNTYpIj48ZwogICAgICAgaWQ9ImcyNS03IgogICAgICAgdHJhbnNmb3JtPSJtYXRyaXgoMS4xMjM2MDA2LDAsMCwxLjEyMzYwMDYsLTMyNC40NjI4MywyOTQuNzQwODMpIgogICAgICAgc3R5bGU9ImZpbGw6IzAwMDAwMDtmaWxsLW9wYWNpdHk6MSI+PHBhdGgKICAgICAgICAgZD0ibSA1OTcuNDYwMjYsMTI0Ljk5NzEyIGEgMjIuNSwyMi41IDAgMCAwIC0yMi41LDIyLjQ5OTkyIDIyLjUsMjIuNSAwIDAgMCAyMi41LDIyLjQ5OTkyIDIyLjUsMjIuNSAwIDAgMCAyMi40OTk5LC0yMi40OTk5MiAyMi41LDIyLjUgMCAwIDAgLTIyLjQ5OTksLTIyLjQ5OTkyIHogbSAyLjQxMTIsNS4xNjY2MSBhIDE3LjUsMTcuNTAwMDAyIDAgMCAxIDE1LjA4ODUsMTcuMzMzMzEgMTcuNSwxNy41MDAwMDIgMCAwIDEgLTE3LjQ5OTcsMTcuNDk5NzEgMTcuNSwxNy41MDAwMDIgMCAwIDEgLTE3LjUwMDMsLTE3LjQ5OTcxIDE3LjUsMTcuNTAwMDAyIDAgMCAxIDE0Ljk5ODEsLTE3LjMyMDM5IHYgNS4wNzM2IGEgMTIuNSwxMi41MDAwMDEgMCAwIDAgLTkuOTk3OSwxMi4yNDY3OSAxMi41LDEyLjUwMDAwMSAwIDAgMCAxMi41MDAxLDEyLjUwMDAxIDEyLjUsMTIuNTAwMDAxIDAgMCAwIDEyLjUsLTEyLjUwMDAxIDEyLjUsMTIuNTAwMDAxIDAgMCAwIC0xMC4wODg4LC0xMi4yNjQ4OCB6IG0gLTIuNDExMiw5LjgzMyBhIDcuNSw3LjUwMDAwMDUgMCAwIDEgNy40OTk4LDcuNTAwMzEgNy41LDcuNTAwMDAwNSAwIDAgMSAtNy40OTk4LDcuNDk5OCA3LjUsNy41MDAwMDA1IDAgMCAxIC03LjUwMDQsLTcuNDk5OCA3LjUsNy41MDAwMDA1IDAgMCAxIDcuNTAwNCwtNy41MDAzMSB6IgogICAgICAgICBzdHlsZT0iZmlsbDojMDAwMDAwO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lO3N0cm9rZS13aWR0aDowLjA1MjkxNjc7c3Ryb2tlLWxpbmVjYXA6c3F1YXJlO3N0cm9rZS1saW5lam9pbjpyb3VuZDtzdHJva2UtbWl0ZXJsaW1pdDowO3BhaW50LW9yZGVyOnN0cm9rZSBtYXJrZXJzIGZpbGwiCiAgICAgICAgIGlkPSJwYXRoNTMtNi0wIiAvPjxnCiAgICAgICAgIGlkPSJnNzAtMi05IgogICAgICAgICB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNTg1LjIyNzg5LC0zMzUuMDAyOTIpIgogICAgICAgICBzdHlsZT0iZmlsbDojMDAwMDAwO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lIj48cGF0aAogICAgICAgICAgIGQ9Im0gMTIzMi41LDQ1NS4wMDAxMyBhIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgLTEyLjUsMTIuNTAwMDIgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAxMi41LDEyLjUwMDAxIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgMTIuNSwtMTIuNTAwMDEgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAtMTIuNSwtMTIuNTAwMDIgeiBtIDAsNC45OTk3IGEgNy41MDAwMDA1LDcuNTAwMDAwNSAwIDAgMSA3LjQ5OTgsNy41MDAzMiA3LjUwMDAwMDUsNy41MDAwMDA1IDAgMCAxIC03LjQ5OTgsNy40OTk4IDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgLTcuNDk5OCwtNy40OTk4IDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgNy40OTk4LC03LjUwMDMyIHoiCiAgICAgICAgICAgc3R5bGU9ImZpbGw6IzAwMDAwMDtmaWxsLW9wYWNpdHk6MTtzdHJva2U6bm9uZTtzdHJva2Utd2lkdGg6MC4wNTI5MTY3O3N0cm9rZS1saW5lY2FwOnNxdWFyZTtzdHJva2UtbGluZWpvaW46cm91bmQ7c3Ryb2tlLW1pdGVybGltaXQ6MDtwYWludC1vcmRlcjpzdHJva2UgbWFya2VycyBmaWxsIgogICAgICAgICAgIGlkPSJwYXRoNzAtMC0zIiAvPjxwYXRoCiAgICAgICAgICAgZD0ibSAxMjMyLjUsNDQ1LjAwMDIzIGEgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAtMTkuMTA0MywxMC42MTM4MiAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAwIC0zLjM4MjIsMTEuMTA4ODggdiAxLjU1NDQzIDM2LjY5OTA1IGggNC45ODkzIHYgLTIzLjMzMDM2IC0xMy44MjEzOCBhIDE3LjUsMTcuNSAwIDAgMSAwLC0wLjMyNDUyIDE3LjUsMTcuNSAwIDAgMSAwLC0wLjMyNTA1IDE3LjUsMTcuNSAwIDAgMSAxNy40OTcyLC0xNy4xNzUxOCAxNy41LDE3LjUgMCAwIDEgMTcuNTAwMiwxNy41MDAyMyAxNy41LDE3LjUgMCAwIDEgLTEzLjQ5NjksMTcuMDM1NjUgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAtNi4wMDMyLC0xLjUzNTgyIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgLTQuMzg0MiwwLjc5NDI2IDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgLTQuODAxOCwzLjIyODIzIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgLTEuMjUwMSwxLjU5NjggMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAtMi4wNjM5LDYuODc2MDcgdiAwLjAwOSA5LjQ5NTU0IGggNC4zNzU5IDAuNjcwOCB2IC05LjAwMSBhIDcuNDg1NDg1MSw3LjQ4NTQ4NTEgMCAwIDEgLTAuMDE4LC0wLjUxMzY2IDcuNDg1NDg1MSw3LjQ4NTQ4NTEgMCAwIDEgMC4wMTgsLTAuNTEzNjcgNy40ODU0ODUxLDcuNDg1NDg1MSAwIDAgMSAzLjQzMzksLTUuNzkxODkgNy40ODU0ODUxLDcuNDg1NDg1MSAwIDAgMSA0LjAzMzksLTEuMTc5NzcgNy40ODU0ODUxLDcuNDg1NDg1MSAwIDAgMSA0Ljg4MzQsMS44MTIyOSA3LjQ4NTQ4NTEsNy40ODU0ODUxIDAgMCAxIDIuNjAxOSw1LjY3MzA0IDcuNDg1NDg1MSw3LjQ4NTQ4NTEgMCAwIDEgLTIuODEyMiw1Ljg0NzcgbCAzLjI0NzgsMy44MjQ1OCBhIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgNC41NjQ2LC05LjY1NzgxIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgLTIuMjAyNSwtNy4wODU4NyAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAwIDE0LjIwMjMsLTIwLjkxMzk3IDIyLjUwMDAwMiwyMi41MDAwMDIgMCAwIDAgLTIyLjQ5OTksLTIyLjQ5OTkyIHoiCiAgICAgICAgICAgc3R5bGU9ImZpbGw6IzAwMDAwMDtmaWxsLW9wYWNpdHk6MTtzdHJva2U6bm9uZTtzdHJva2Utd2lkdGg6MC4wNTI5MTY3O3N0cm9rZS1saW5lY2FwOnNxdWFyZTtzdHJva2UtbGluZWpvaW46cm91bmQ7c3Ryb2tlLW1pdGVybGltaXQ6MDtwYWludC1vcmRlcjpzdHJva2UgbWFya2VycyBmaWxsIgogICAgICAgICAgIGlkPSJwYXRoNjktNi02IiAvPjwvZz48cGF0aAogICAgICAgICBkPSJtIDY3NC45OTk5OCwxMjUuMDQ0NjEgdiAyMS41NDkwOCAxLjkxMDQ3IDIxLjQ5NTg1IGggNC45OTE0MyB2IC04LjI5NTEgLTEzLjUxODA0IGEgMTcuNSwxNy41IDAgMCAxIC0wLjAxMTksLTAuNjM4MiAxNy41LDE3LjUgMCAwIDEgMC4wMTE5LC0wLjYzODcyIDE3LjUsMTcuNSAwIDAgMSAxNy40ODgzNCwtMTYuODYxNTEgMTcuNSwxNy41IDAgMCAxIDUuMDAwNzIsMC43MzAxOSAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAxIDUuMmUtNCwwIDIyLjUwMDAwMiwyMi41MDAwMDIgMCAwIDAgLTMuNzUwNjcsNC4zMzMwNyAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIC0xLjI1MDU3LC0wLjA2MyAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIC0xMi41MDAwMiwxMi41MDAwMSAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIDMuNjM0OTIsOC44MTIzOCAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIDIuOTIwMjQsMi4xODM4NSAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIDMuNDIxNSwxLjI0NjQzIHYgNS4wNzQ2MyA1LjA0MTAzIGEgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAyLjUyMzM2LDAuMTQxNiAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAwIDIuNDcwMTMsLTAuMTM1OTEgdiAtNS4wMzk0OSAtMy4yMTk0NCAtMS44NTE1NyAtNS4xNzIyOSBhIDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgLTIuNDcwMTMsMC40MTg1OCA3LjUwMDAwMDUsNy41MDAwMDA1IDAgMCAxIC0xLjI0OTU0LC0wLjEwNDM5IDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgLTEuMjczODIsLTAuMzMyMjggNy41MDAwMDA1LDcuNTAwMDAwNSAwIDAgMSAtMS41NjczNSwtMC43NzY2OSA3LjUwMDAwMDUsNy41MDAwMDA1IDAgMCAxIC0xLjIzOTIsLTEuMDA5MjUgNy41MDAwMDA1LDcuNTAwMDAwNSAwIDAgMSAtMi4xNzA0MSwtNS4yNzcxOSA3LjUwMDAwMDUsNy41MDAwMDA1IDAgMCAxIDYuMjUwNzgsLTcuMzk1NDIgNy41MDAwMDA1LDcuNTAwMDAwNSAwIDAgMSAxLjI0OTU0LC0wLjEwNDkgNy41MDAwMDA1LDcuNTAwMDAwNSAwIDAgMSAzLjc1MjIyLDEuMDA3MTcgNy41MDAwMDA1LDcuNTAwMDAwNSAwIDAgMSAzLjc0NzU4LDYuNDM5NCA3LjUwMDAwMDUsNy41MDAwMDA1IDAgMCAxIDAsMC4wNTM4IDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgLTAuMDMyNiwwLjcwMDIxIHYgOS4zMjQ1IDIuMTg5MDEgMC4yNjY2NSAzLjM0NjU3IDIuODU5MjYgMi41Mzg4NiAxLjIzMyBoIDUuMDA4NDggdiAtMS4yNTM2NyAtMi40Nzk5NSAtMi45MjQ4OSAtMy41Mjc5NSAtMi4yODk3OCAtMi41MTA0NCAtNi42OTEwNyBhIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgMC4wMjQzLC0wLjc4MDMxIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgLTIuNDk5NTksLTcuNDk5OCAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIC0zLjc1MDE2LC0zLjMyNDg2IDE3LjUsMTcuNSAwIDAgMSAzLjc0OTEzLC0zLjUzNTcxIDE3LjUsMTcuNSAwIDAgMSAzLjc1MDY3LDMuNTM1MTkgMTcuNSwxNy41IDAgMCAxIDIuNDk5NTksNC4zMjk5NyAxNy41LDE3LjUgMCAwIDEgMS4yNTAwNSw2LjQ5NTIxIDE3LjUsMTcuNSAwIDAgMSAtMC4wMDYsMC40NzM4NyBoIDUuMDAxMjUgYSAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAwIDAuMDA1LC0wLjQ3Mzg3IDIyLjUwMDAwMiwyMi41MDAwMDIgMCAwIDAgLTEuMjUwMDUsLTcuMzk1NDIgNy41MDAwMDA1LDcuNTAwMDAwNSAwIDAgMSA2LjI1MDI3LDcuMzk1NDIgNy41MDAwMDA1LDcuNTAwMDAwNSAwIDAgMSAtNi4yNTA3OSw3LjM5NDkgNy41MDAwMDA1LDcuNTAwMDAwNSAwIDAgMSAtMS4yNDkwMSwwLjEwNDkgNy41MDAwMDA1LDcuNTAwMDAwNSAwIDAgMSAtMC4wOTU2LC01LjJlLTQgdiAyLjk5MTAzIDIuMDA5NyBhIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgMC4wOTU2LDAgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAxMi41MDAwMSwtMTIuNTAwMDEgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAtMTIuNTAwMDEsLTEyLjUwMDAxIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgLTEuMjUwNTcsMC4wNjMgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAtMy43NTA2OCwtNC4zMzM1OCAxNy41LDE3LjUgMCAwIDEgNS4wMDEyNSwtMC43Mjk2OCAxNy41LDE3LjUgMCAwIDEgMTcuNDk5NywxNy41MDAyMyAxNy41LDE3LjUgMCAwIDEgLTUuMTI1NzgsMTIuMzc0NDQgbCAzLjUzNTcsMy41MzU3IGEgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCA2LjU5MDI5LC0xNS45MTAxNCAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAwIC0yMi40OTk5MSwtMjIuNDk5OTIgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAtOS45OTkzOSwyLjM0NTA4IDIyLjUwMDAwMiwyMi41MDAwMDIgMCAwIDAgLTUuMmUtNCwwIDIyLjUwMDAwMiwyMi41MDAwMDIgMCAwIDAgLTEwLjAwMDQyLC0yLjM0NTA4IDIyLjUwMDAwMiwyMi41MDAwMDIgMCAwIDAgLTE3LjQ4ODM0LDguMzQ0MTkgdiAtOC4zNDgzMyB6IgogICAgICAgICBzdHlsZT0iZmlsbDojMDAwMDAwO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lO3N0cm9rZS13aWR0aDowLjA1MjkxNjc7c3Ryb2tlLWxpbmVjYXA6c3F1YXJlO3N0cm9rZS1saW5lam9pbjpyb3VuZDtzdHJva2UtbWl0ZXJsaW1pdDowO3BhaW50LW9yZGVyOnN0cm9rZSBtYXJrZXJzIGZpbGwiCiAgICAgICAgIGlkPSJwYXRoMjEtMCIgLz48cGF0aAogICAgICAgICBkPSJtIDU2Mi40ODY0NywxMTAuMDIzMzEgYSAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAwIC0xOS4xMDQyNiwxMC42MTQzNCAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAwIC0zLjM4MjIyLDExLjEwODM2IHYgMS41NTQ0MyAzNi42OTk1NyBoIDQuOTg5ODggdiAtMjMuMzMwODggYSAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAwIDQuOTk2MDcsNC41NjIgdiAxOC43MzA2NCBoIDUuMDQ3NzYgdiAtMTYuMjA4MzEgYSAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAwIDcuNDQzOTksMS4yNzAyIHYgLTUuMDAwMjEgYSAxNy41LDE3LjUgMCAwIDEgLTcuNDQzOTksLTEuNjY2MDUgdiAtNS43OTg2MSAtOS4xOTQyNyBhIDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgLTAuMDQ3LC0wLjg0MTI5IDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgMCwtNS4yZS00IDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgNy40OTk4LC03LjQ5OTI4IDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgNy41MDAzMiw3LjQ5ODI1IGggNC45OTk3IGEgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAtMTIuNTAwMDIsLTEyLjQ5ODQ2IDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgLTEyLjUwMDAxLDEyLjQ5OTQ5IGggLTUuMmUtNCB2IDEyLjI0NzMyIGEgMTcuNSwxNy41IDAgMCAxIC00Ljk5NjA3LC0xMS45MjE3NiAxNy41LDE3LjUgMCAwIDEgLTAuMDAzLC0wLjMyNTA0IDE3LjUsMTcuNSAwIDAgMSAwLjAwMywtMC4zMjQ1MyAxNy41LDE3LjUgMCAwIDEgMTcuNDk2NiwtMTcuMTc1MTggMTcuNSwxNy41IDAgMCAxIDEyLjc0NzU1LDUuNTEwMjYgbCAzLjM5NzcyLC0zLjY4MTQzIGEgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAtMTYuMTQ1MjcsLTYuODI5MDQgeiIKICAgICAgICAgc3R5bGU9ImZpbGw6IzAwMDAwMDtmaWxsLW9wYWNpdHk6MTtzdHJva2U6bm9uZTtzdHJva2Utd2lkdGg6MC4wNDY3OTE2O3N0cm9rZS1saW5lY2FwOnNxdWFyZTtzdHJva2UtbGluZWpvaW46cm91bmQ7c3Ryb2tlLW1pdGVybGltaXQ6MDtwYWludC1vcmRlcjpzdHJva2UgbWFya2VycyBmaWxsIgogICAgICAgICBpZD0icGF0aDYtNiIgLz48L2c+PC9nPjwvc3ZnPgo=",
+									"logoSvg": true,
+									"fit": "fit",
+									"iconColour": "primary"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "205c8c42-5162-4291-823e-1f314a451fd7",
+						"type": "module",
+						"config": {
+							"name": "",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "picture",
+								"values": {
+									"iconPicture": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhLS0gQ3JlYXRlZCB3aXRoIElua3NjYXBlIChodHRwOi8vd3d3Lmlua3NjYXBlLm9yZy8pIC0tPgoKPHN2ZwogICB3aWR0aD0iMjE5LjA2OTQxbW0iCiAgIGhlaWdodD0iNjcuNjE5NDUzbW0iCiAgIHZpZXdCb3g9IjAgMCAyMTkuMDY5NDEgNjcuNjE5NDU1IgogICB2ZXJzaW9uPSIxLjEiCiAgIGlkPSJzdmcxIgogICB4bWw6c3BhY2U9InByZXNlcnZlIgogICB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiAgIHhtbG5zOnN2Zz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxkZWZzCiAgICAgaWQ9ImRlZnMxIiAvPjxnCiAgICAgaWQ9ImxheWVyMSIKICAgICB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNC42MjA5NjgsLTQxOC40ODQyOSkiPjxnCiAgICAgICBpZD0iZzI2LTMiCiAgICAgICB0cmFuc2Zvcm09Im1hdHJpeCgxLjEyMzYwMDYsMCwwLDEuMTIzNjAwNiwtNjQxLjM2NTI4LDM5MC4zOTQyMykiCiAgICAgICBzdHlsZT0iZmlsbDojMDAwMDAwO2ZpbGwtb3BhY2l0eToxIj48cGF0aAogICAgICAgICBkPSJtIDU1Mi40MzA3OSwyNS4wMDAwMDEgYSAxMi40NTk4MTMsMTIuNDU5ODEzIDAgMCAwIC03LjQ2LDIuNDc5OTUgMTIuNDU5ODEzLDEyLjQ1OTgxMyAwIDAgMCAtNC45NzA4LDkuMTI4MTMgdiAxLjcwMzI1IDIzLjA0OTc2IDIuMjc3OSBhIDIyLjUsMjIuNSAwIDAgMCAwLjQyNTgsMy4zNjEwMyAyMi41LDIyLjUgMCAwIDAgMjIuMDQ1MiwxNy45OTk5NCAyMi41LDIyLjUgMCAwIDAgMjIuNDk5OSwtMjIuNDk5OTIgMjIuNSwyMi41IDAgMCAwIC0yMC4wOTAyLC0yMi4zNzA3MyB2IC0yLjE3NDAzIC0wLjk5MDYzIGEgMTIuNDU5ODEzLDEyLjQ1OTgxMyAwIDAgMCAtMS40ODgzLC01LjQyNzU4IDEyLjQ1OTgxMywxMi40NTk4MTMgMCAwIDAgLTEwLjk2MTYsLTYuNTM3MDcgeiBtIDAuMDQsNS4wMDAyMSBhIDcuNSw3LjUgMCAwIDEgNy40OTk4LDcuNDI1MzkgNy41LDcuNSAwIDAgMSA1ZS00LDAuMDc0NCA3LjUsNy41IDAgMCAxIC01ZS00LDAuMDczOSB2IDIuNTY1NzQgYSAyMi41LDIyLjUgMCAwIDAgLTAuNTAyOCwwLjA2MiAyMi41LDIyLjUgMCAwIDAgLTEwLjE5OTksNC4wNzk4NSAyMi41LDIyLjUgMCAwIDAgLTMuODE1MywzLjUwMDU2IDIyLjUsMjIuNSAwIDAgMCAtMC40ODE2LDAuNTc2MTkgdiAtMC45MTgyOSAtOS45NzkyMyBhIDcuNSw3LjUgMCAwIDEgNy40OTk4LC03LjQ2MDUzIHogbSAxMi40MTAxLDE1LjE2NjUyIGEgMTcuNSwxNy41MDAwMDIgMCAwIDEgMTUuMDksMTcuMzMzMzEgMTcuNSwxNy41MDAwMDIgMCAwIDEgLTE3LjQ5OTcsMTcuNDk5NyAxNy41LDE3LjUwMDAwMiAwIDAgMSAtMTcuNTAwMiwtMTcuNDQ2OTkgdiAtMC4xMDU5NCBhIDE3LjUsMTcuNTAwMDAyIDAgMCAxIDUuNTUyNiwtMTIuNjkyNzYgMTcuNSwxNy41MDAwMDIgMCAwIDEgOS40NDcsLTQuNTc0OTIgdiAyLjIwMDM4IDIuODczMjEgYSAxMi41LDEyLjUwMDAwMSAwIDAgMCAtOS45OTk0LDEyLjI0NzMyIDEyLjUsMTIuNTAwMDAxIDAgMCAwIDEyLjUsMTIuNTAwMDEgMTIuNSwxMi41MDAwMDEgMCAwIDAgMTIuNSwtMTIuNTAwMDEgMTIuNSwxMi41MDAwMDEgMCAwIDAgLTEwLjA5MDMsLTEyLjI2NTQgeiBtIC0yLjQwOTcsOS44MzI5OSBhIDcuNSw3LjUwMDAwMDUgMCAwIDEgNy40OTk4LDcuNTAwMzIgNy41LDcuNTAwMDAwNSAwIDAgMSAtNy40OTk4LDcuNDk5OCA3LjUsNy41MDAwMDA1IDAgMCAxIC03LjUwMDMsLTcuNDk5OCA3LjUsNy41MDAwMDA1IDAgMCAxIDcuNTAwMywtNy41MDAzMiB6IgogICAgICAgICBzdHlsZT0iZmlsbDojMDAwMDAwO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lO3N0cm9rZS13aWR0aDowLjA1MjkxNjc7c3Ryb2tlLWxpbmVjYXA6c3F1YXJlO3N0cm9rZS1saW5lam9pbjpyb3VuZDtzdHJva2UtbWl0ZXJsaW1pdDowO3BhaW50LW9yZGVyOnN0cm9rZSBtYXJrZXJzIGZpbGwiCiAgICAgICAgIGlkPSJwYXRoNTItNSIgLz48cGF0aAogICAgICAgICBkPSJtIDcyMi41NDAwOSwyNS4wMjM0ODEgYSAxMi40NTk4MTMsMTIuNDU5ODEzIDAgMCAxIDcuNDYsMi40Nzk5NSAxMi40NTk4MTMsMTIuNDU5ODEzIDAgMCAxIDQuOTcwOCw5LjEyODEzIHYgMS43MDMyNSAyMy4wNDk3NiAyLjI3NzkgYSAyMi41LDIyLjUgMCAwIDEgLTAuNDI1OCwzLjM2MTAzIDIyLjUsMjIuNSAwIDAgMSAtMjIuMDQ1MiwxNy45OTk5NCAyMi41LDIyLjUgMCAwIDEgLTIyLjQ5OTksLTIyLjQ5OTkyIDIyLjUsMjIuNSAwIDAgMSAyMC4wOTAyLC0yMi4zNzA3MyB2IC0yLjE3NDAzIC0wLjk5MDYzIGEgMTIuNDU5ODEzLDEyLjQ1OTgxMyAwIDAgMSAxLjQ4ODMsLTUuNDI3NTggMTIuNDU5ODEzLDEyLjQ1OTgxMyAwIDAgMSAxMC45NjE2LC02LjUzNzA3IHogbSAtMC4wNCw1LjAwMDIxIGEgNy41LDcuNSAwIDAgMCAtNy40OTk4LDcuNDI1MzkgNy41LDcuNSAwIDAgMCAtNWUtNCwwLjA3NDQgNy41LDcuNSAwIDAgMCA1ZS00LDAuMDczOSB2IDIuNTY1NzQgYSAyMi41LDIyLjUgMCAwIDEgMC41MDI4LDAuMDYyIDIyLjUsMjIuNSAwIDAgMSAxMC4xOTk5LDQuMDc5ODUgMjIuNSwyMi41IDAgMCAxIDMuODE1MywzLjUwMDU2IDIyLjUsMjIuNSAwIDAgMSAwLjQ4MTYsMC41NzYxOSB2IC0wLjkxODI5IC05Ljk3OTIzIGEgNy41LDcuNSAwIDAgMCAtNy40OTk4LC03LjQ2MDUzIHogbSAtMTIuNDEwMSwxNS4xNjY1MiBhIDE3LjUsMTcuNTAwMDAyIDAgMCAwIC0xNS4wOSwxNy4zMzMzMSAxNy41LDE3LjUwMDAwMiAwIDAgMCAxNy40OTk3LDE3LjQ5OTcgMTcuNSwxNy41MDAwMDIgMCAwIDAgMTcuNTAwMiwtMTcuNDQ2OTkgdiAtMC4xMDU5NCBhIDE3LjUsMTcuNTAwMDAyIDAgMCAwIC01LjU1MjYsLTEyLjY5Mjc2IDE3LjUsMTcuNTAwMDAyIDAgMCAwIC05LjQ0NywtNC41NzQ5MiB2IDIuMjAwMzggMi44NzMyMSBhIDEyLjUsMTIuNTAwMDAxIDAgMCAxIDkuOTk5NCwxMi4yNDczMiAxMi41LDEyLjUwMDAwMSAwIDAgMSAtMTIuNSwxMi41MDAwMSAxMi41LDEyLjUwMDAwMSAwIDAgMSAtMTIuNSwtMTIuNTAwMDEgMTIuNSwxMi41MDAwMDEgMCAwIDEgMTAuMDkwMywtMTIuMjY1NCB6IG0gMi40MDk3LDkuODMyOTkgYSA3LjUsNy41MDAwMDA1IDAgMCAwIC03LjQ5OTgsNy41MDAzMiA3LjUsNy41MDAwMDA1IDAgMCAwIDcuNDk5OCw3LjQ5OTggNy41LDcuNTAwMDAwNSAwIDAgMCA3LjUwMDMsLTcuNDk5OCA3LjUsNy41MDAwMDA1IDAgMCAwIC03LjUwMDMsLTcuNTAwMzIgeiIKICAgICAgICAgc3R5bGU9ImZpbGw6IzAwMDAwMDtmaWxsLW9wYWNpdHk6MTtzdHJva2U6bm9uZTtzdHJva2Utd2lkdGg6MC4wNTI5MTY3O3N0cm9rZS1saW5lY2FwOnNxdWFyZTtzdHJva2UtbGluZWpvaW46cm91bmQ7c3Ryb2tlLW1pdGVybGltaXQ6MDtwYWludC1vcmRlcjpzdHJva2UgbWFya2VycyBmaWxsIgogICAgICAgICBpZD0icGF0aDUyLTAtNiIgLz48cGF0aAogICAgICAgICBkPSJtIDYxMi41MDAwOSwzOS45NDY5OTEgYSAyMi41LDIyLjUgMCAwIDAgLTIyLjUsMjIuNDk5OTIgMjIuNSwyMi41IDAgMCAwIDIyLjUsMjIuNDk5OTIgMjIuNSwyMi41IDAgMCAwIDIyLjQ5OTksLTIyLjQ5OTkyIDIyLjUsMjIuNSAwIDAgMCAtMjIuNDk5OSwtMjIuNDk5OTIgeiBtIDIuNDExMiw1LjE2NjYxIGEgMTcuNSwxNy41MDAwMDIgMCAwIDEgMTUuMDg4NSwxNy4zMzMzMSAxNy41LDE3LjUwMDAwMiAwIDAgMSAtMTcuNDk5NywxNy40OTk3MSAxNy41LDE3LjUwMDAwMiAwIDAgMSAtMTcuNTAwMywtMTcuNDk5NzEgMTcuNSwxNy41MDAwMDIgMCAwIDEgMTQuOTk4MSwtMTcuMzIwMzkgdiA1LjA3MzYgYSAxMi41LDEyLjUwMDAwMSAwIDAgMCAtOS45OTc5LDEyLjI0Njc5IDEyLjUsMTIuNTAwMDAxIDAgMCAwIDEyLjUwMDEsMTIuNTAwMDEgMTIuNSwxMi41MDAwMDEgMCAwIDAgMTIuNSwtMTIuNTAwMDEgMTIuNSwxMi41MDAwMDEgMCAwIDAgLTEwLjA4ODgsLTEyLjI2NDg4IHogbSAtMi40MTEyLDkuODMzIGEgNy41LDcuNTAwMDAwNSAwIDAgMSA3LjQ5OTgsNy41MDAzMSA3LjUsNy41MDAwMDA1IDAgMCAxIC03LjQ5OTgsNy40OTk4IDcuNSw3LjUwMDAwMDUgMCAwIDEgLTcuNTAwNCwtNy40OTk4IDcuNSw3LjUwMDAwMDUgMCAwIDEgNy41MDA0LC03LjUwMDMxIHoiCiAgICAgICAgIHN0eWxlPSJmaWxsOiMwMDAwMDA7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOm5vbmU7c3Ryb2tlLXdpZHRoOjAuMDUyOTE2NztzdHJva2UtbGluZWNhcDpzcXVhcmU7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZS1taXRlcmxpbWl0OjA7cGFpbnQtb3JkZXI6c3Ryb2tlIG1hcmtlcnMgZmlsbCIKICAgICAgICAgaWQ9InBhdGg1My0yIiAvPjxnCiAgICAgICAgIGlkPSJnNzAtOSIKICAgICAgICAgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTU3MC4wMTM1NCwtNDE5Ljk3NjQ1KSIKICAgICAgICAgc3R5bGU9ImZpbGw6IzAwMDAwMDtmaWxsLW9wYWNpdHk6MTtzdHJva2U6bm9uZSI+PHBhdGgKICAgICAgICAgICBkPSJtIDEyMzIuNSw0NTUuMDAwMTMgYSAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIC0xMi41LDEyLjUwMDAyIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgMTIuNSwxMi41MDAwMSAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIDEyLjUsLTEyLjUwMDAxIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgLTEyLjUsLTEyLjUwMDAyIHogbSAwLDQuOTk5NyBhIDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgNy40OTk4LDcuNTAwMzIgNy41MDAwMDA1LDcuNTAwMDAwNSAwIDAgMSAtNy40OTk4LDcuNDk5OCA3LjUwMDAwMDUsNy41MDAwMDA1IDAgMCAxIC03LjQ5OTgsLTcuNDk5OCA3LjUwMDAwMDUsNy41MDAwMDA1IDAgMCAxIDcuNDk5OCwtNy41MDAzMiB6IgogICAgICAgICAgIHN0eWxlPSJmaWxsOiMwMDAwMDA7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOm5vbmU7c3Ryb2tlLXdpZHRoOjAuMDUyOTE2NztzdHJva2UtbGluZWNhcDpzcXVhcmU7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZS1taXRlcmxpbWl0OjA7cGFpbnQtb3JkZXI6c3Ryb2tlIG1hcmtlcnMgZmlsbCIKICAgICAgICAgICBpZD0icGF0aDcwLTEiIC8+PHBhdGgKICAgICAgICAgICBkPSJtIDEyMzIuNSw0NDUuMDAwMjMgYSAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAwIC0xOS4xMDQzLDEwLjYxMzgyIDIyLjUwMDAwMiwyMi41MDAwMDIgMCAwIDAgLTMuMzgyMiwxMS4xMDg4OCB2IDEuNTU0NDMgMzYuNjk5MDUgaCA0Ljk4OTMgdiAtMjMuMzMwMzYgLTEzLjgyMTM4IGEgMTcuNSwxNy41IDAgMCAxIDAsLTAuMzI0NTIgMTcuNSwxNy41IDAgMCAxIDAsLTAuMzI1MDUgMTcuNSwxNy41IDAgMCAxIDE3LjQ5NzIsLTE3LjE3NTE4IDE3LjUsMTcuNSAwIDAgMSAxNy41MDAyLDE3LjUwMDIzIDE3LjUsMTcuNSAwIDAgMSAtMTMuNDk2OSwxNy4wMzU2NSAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIC02LjAwMzIsLTEuNTM1ODIgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAtNC4zODQyLDAuNzk0MjYgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAtNC44MDE4LDMuMjI4MjMgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAtMS4yNTAxLDEuNTk2OCAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIC0yLjA2MzksNi44NzYwNyB2IDAuMDA5IDkuNDk1NTQgaCA0LjM3NTkgMC42NzA4IHYgLTkuMDAxIGEgNy40ODU0ODUxLDcuNDg1NDg1MSAwIDAgMSAtMC4wMTgsLTAuNTEzNjYgNy40ODU0ODUxLDcuNDg1NDg1MSAwIDAgMSAwLjAxOCwtMC41MTM2NyA3LjQ4NTQ4NTEsNy40ODU0ODUxIDAgMCAxIDMuNDMzOSwtNS43OTE4OSA3LjQ4NTQ4NTEsNy40ODU0ODUxIDAgMCAxIDQuMDMzOSwtMS4xNzk3NyA3LjQ4NTQ4NTEsNy40ODU0ODUxIDAgMCAxIDQuODgzNCwxLjgxMjI5IDcuNDg1NDg1MSw3LjQ4NTQ4NTEgMCAwIDEgMi42MDE5LDUuNjczMDQgNy40ODU0ODUxLDcuNDg1NDg1MSAwIDAgMSAtMi44MTIyLDUuODQ3NyBsIDMuMjQ3OCwzLjgyNDU4IGEgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCA0LjU2NDYsLTkuNjU3ODEgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAtMi4yMDI1LC03LjA4NTg3IDIyLjUwMDAwMiwyMi41MDAwMDIgMCAwIDAgMTQuMjAyMywtMjAuOTEzOTcgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAtMjIuNDk5OSwtMjIuNDk5OTIgeiIKICAgICAgICAgICBzdHlsZT0iZmlsbDojMDAwMDAwO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lO3N0cm9rZS13aWR0aDowLjA1MjkxNjc7c3Ryb2tlLWxpbmVjYXA6c3F1YXJlO3N0cm9rZS1saW5lam9pbjpyb3VuZDtzdHJva2UtbWl0ZXJsaW1pdDowO3BhaW50LW9yZGVyOnN0cm9rZSBtYXJrZXJzIGZpbGwiCiAgICAgICAgICAgaWQ9InBhdGg2OS0yIiAvPjwvZz48L2c+PC9nPjwvc3ZnPgo=",
+									"logoSvg": true,
+									"fit": "fit",
+									"iconColour": "primary"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "5da56fd7-51ec-4107-a169-6219d65dea7c",
+						"type": "module",
+						"config": {
+							"name": "",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "picture",
+								"values": {
+									"iconPicture": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhLS0gQ3JlYXRlZCB3aXRoIElua3NjYXBlIChodHRwOi8vd3d3Lmlua3NjYXBlLm9yZy8pIC0tPgoKPHN2ZwogICB3aWR0aD0iMTkwLjk1NTkzbW0iCiAgIGhlaWdodD0iNjcuNTMxMTJtbSIKICAgdmlld0JveD0iMCAwIDE5MC45NTU5MyA2Ny41MzExMjIiCiAgIHZlcnNpb249IjEuMSIKICAgaWQ9InN2ZzEiCiAgIHhtbDpzcGFjZT0icHJlc2VydmUiCiAgIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICAgeG1sbnM6c3ZnPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnMKICAgICBpZD0iZGVmczEiIC8+PGcKICAgICBpZD0ibGF5ZXIxIgogICAgIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0yODIuNTUwNDgsLTI5My4xMDUpIj48ZwogICAgICAgaWQ9Imc5NC0yIgogICAgICAgdHJhbnNmb3JtPSJtYXRyaXgoMS4xMjM2MDA2LDAsMCwxLjEyMzYwMDYsLTEwMzIuMDYyMiwtMTY3LjU0NTAyKSIKICAgICAgIHN0eWxlPSJmaWxsOiMwMDAwMDA7ZmlsbC1vcGFjaXR5OjEiPjxwYXRoCiAgICAgICAgIGQ9Im0gMTMwNy41MjU3LDQxMC4wNTMwMSBjIC0yLjgyNTMsMmUtNSAtNS40MzE0LDAuOTM2MTMgLTcuNTI1NywyLjUxNTA5IC0zLjAyNzYsMi4yODI2MyAtNC45ODUxLDUuOTA4NjggLTQuOTg1Miw5Ljk5MTY0IHYgMjQuMTI1MTQgMS42ODMxIGEgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCA0Ljk4NTIsMTMuMzAxNTEgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAxNy40ODk0LDguMzU3MTIgdiAwLjAxIGggMTQuNzg3NyBhIDcuNjU2OTcxNyw3LjUwMzEwOTQgMCAwIDEgLTAuNDk4NywtMC4wMzQ2IDcuNjU2OTcxNyw3LjUwMzEwOTQgMCAwIDAgMC41MTQ3LDAuMDM0NiA3LjY1Njk3MTcsNy41MDMxMDk0IDAgMCAwIDcuMjI1NCwtNS4wMTk4NSA3LjY1Njk3MTcsNy41MDMxMDk0IDAgMCAwIDAuNDMxNSwtMi40ODM1NyBoIC01LjEwNTEgYSAyLjU1MjMyMzcsMi41MDEwMzYyIDAgMCAxIC0yLjI1LDIuNDgzNTcgMi41NTIzMjM3LDIuNTAxMDM2MiAwIDAgMSAtMC4zMDE4LDAuMDE3NiBoIC0wLjY2MTQgLTYuNTU3OCAtNy41ODQ1IHYgLTAuMDA4IEEgMTcuNSwxNy41IDAgMCAxIDEzMDAsNDQ3LjY3MDgzIGEgMTcuNSwxNy41IDAgMCAxIDAsLTAuMTQ0MTggMTcuNSwxNy41IDAgMCAxIDAsLTAuMTQ0NyB2IC0xMy45OTg2MiAtMS4xMDEyMyBjIDAuNDI3OCwtMC4wODgxIDAuODQ3NiwtMC4xOTc4NiAxLjI1ODksLTAuMzI4MTQgMS4zNTcxLC0wLjQzMDAyIDIuNjE3MywtMS4wODMzMiAzLjczNTEsLTEuOTE2NjggdiA1LjI0NjcxIDExLjc0NzYgaCAwLjAxNSBhIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgLTAuMDEsMC40OTUwNiAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIDEyLjQ5MDIsMTIuNTAwMDEgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAwLjAxLDAgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCA4LjQwNTIsLTMuMjQ3ODYgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAxLjU5NTIsLTEuNzUyODcgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAwLjg2NDEsLTEuMzE4MjYgdiAtNS4yZS00IGwgLTQuMjI0MSwtMi42OTQ5MyBhIDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgLTEuNTI5MSwyLjAwMjQ3IDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgLTUuMTEwOCwyLjAxMTc2IGggLTVlLTQgYSA3LjUwMDAwMDUsNy41MDAwMDA1IDAgMCAxIC03LjQ5OTgsLTcuNDk5OCA3LjUwMDAwMDUsNy41MDAwMDA1IDAgMCAxIDAuMDE2LC0wLjQ5NTA2IDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgMC4wMzUsLTAuMzgzNDQgdiAtOS4xNjAxNyAtNS43OTcwNiAtNS4zOTYwNSAtNi4yNDE0OCBjIC0zZS00LDAuMTQzMSAtMC4wMTMsMC4yODMzOCAtMC4wMTgsMC40MjUzIDAuMDEsLTAuMTQ5NzUgMC4wMTgsLTAuMjk4MDEgMC4wMTgsLTAuNDQ5MDcgaCAtNS4wNTY2IGMgMCwwLjAwNCAwLDAuMDA4IDAsMC4wMTE5IC0wLjAxMywzLjI0ODExIC0yLjA5MTMsNi4wMDk4NyAtNC45OTQsNy4wNDI5OSB2IC00Ljk4NjI2IGMgMC4yNDc4LC0zLjkyMTU2IDMuNTEyNywtNy4wMjUwOCA3LjUwODEsLTcuMDI0OSAwLjAxLC0xZS01IDAuMDExLC0xZS01IDAuMDE3LDAgeiIKICAgICAgICAgc3R5bGU9ImZpbGw6IzAwMDAwMDtmaWxsLW9wYWNpdHk6MTtzdHJva2U6bm9uZTtzdHJva2Utd2lkdGg6MC4wNTE1Mjk2O3N0cm9rZS1saW5lY2FwOnNxdWFyZTtzdHJva2UtbGluZWpvaW46cm91bmQ7c3Ryb2tlLW1pdGVybGltaXQ6MDtwYWludC1vcmRlcjpzdHJva2UgbWFya2VycyBmaWxsIgogICAgICAgICBpZD0icGF0aDkzLTMiIC8+PHBhdGgKICAgICAgICAgZD0ibSAxMjc0LjUzNTYsNDA5Ljk5OTc4IGEgMTUsMTUgMCAwIDAgLTE1LjAwMDEsMTUuMDAwMTIgaCA0Ljk5OTcgYSAxMCwxMCAwIDAgMSAxMC4wMDA0LC05Ljk5OTkxIDEwLDEwIDAgMCAxIDkuOTk5OSw5Ljk5OTkxIDEwLDEwIDAgMCAxIC0yLjQ5OSw2LjYxMzU1IHYgLTQuMTExOSBjIC0xMGUtNSwtNC4xNDQ4OSAtMy4zNTk4LC03LjUwNDg5IC03LjUwNCwtNy41MDQ5NiAtNC4xNDQ0LC0xLjVlLTQgLTcuNTA0MywzLjM1OTkyIC03LjUwNDQsNy41MDQ5NiAwLjAxLDAuMTY4NTggMC4wMTgsMC4zMzY1NyAwLjAzNSwwLjUwNDM3IC0wLjAxNywtMC4xNjI2NCAtMC4wMjksLTAuMzI1NDYgLTAuMDM1LC0wLjQ4ODg2IHYgNC4wOTAxOSA2LjM3NzkgbCAtMC4wMSwxNy40MjM3NCB2IDcuMDY4MzEgbCAtNmUtNCwwLjAxODEgYyAwLDAuMDA1IDEwZS01LDAuMDExMSAwLDAuMDE2NSAtMC4wMiwxLjM2MzM3IC0xLjE0MTgsMi40NjQ3OCAtMi41MTI1LDIuNDY0OTcgaCAtMS41MDQ4IHYgNS4wMDAyMSBoIDEuNDg5MyBjIC0wLjE2MzYsLTAuMDA2IC0wLjMyNjYsLTAuMDE3NyAtMC40ODk0LC0wLjAzNDYgMC4xNjgsMC4wMTcyIDAuMzM2MSwwLjAyODcgMC41MDQ5LDAuMDM0NiAwLjg3OTgsLTNlLTUgMS43MjQ0LC0wLjE1MTA5IDIuNTA4OSwtMC40Mjg0IDIuOTE0OSwtMS4wMzAyNyA1LjAwMzMsLTMuODA0OTIgNS4wMDU0LC03LjA2Njc1IHYgLTAuMDEgbCAwLjAxNiwtMjIuNjgyMzQgdiAtNS4xMDcxOCAtMC4xMDQ5IC03LjA3NjA2IGMgMmUtNCwtMS4zODE1MyAxLjEyMDQsLTIuNTAxNjggMi41MDE3LC0yLjUwMTY1IDEuMzgxMiwxLjllLTQgMi41MDA5LDEuMTIwMjcgMi41MDExLDIuNTAxNjUgdiA3LjA3NjA2IDAuMTA0MzggNS4xMDg3NCBsIC0wLjAyNCwzMC4yMDk1MiBoIDQuOTk5NyBsIDAuMDI0LC0zMi4wMDc4NiBhIDE1LDE1IDAgMCAwIDcuNTAzNCwtMTIuOTkyNDkgMTUsMTUgMCAwIDAgLTE0Ljk5OTYsLTE1LjAwMDEyIHoiCiAgICAgICAgIHN0eWxlPSJmaWxsOiMwMDAwMDA7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOiMwMDAwMDA7c3Ryb2tlLXdpZHRoOjAuMDQ1ODcwNTtzdHJva2UtbGluZWNhcDpzcXVhcmU7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZS1taXRlcmxpbWl0OjA7cGFpbnQtb3JkZXI6c3Ryb2tlIG1hcmtlcnMgZmlsbCIKICAgICAgICAgaWQ9InBhdGg5NC03IiAvPjxnCiAgICAgICAgIGlkPSJnNzYtNSIKICAgICAgICAgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAzNSw3MC4wMDAwMTIpIgogICAgICAgICBzdHlsZT0iZmlsbDojMDAwMDAwO2ZpbGwtb3BhY2l0eToxIj48cGF0aAogICAgICAgICAgIGQ9Ik0gMTU3LjQ5OTkxLDM0MC4wMDAwMSBBIDIyLjUwMDAwMiwyMi41MDAwMDIgMCAwIDAgMTM1LDM2Mi40OTk5MyBhIDIyLjUwMDAwMiwyMi41MDAwMDIgMCAwIDAgOC4zNTc2MywxNy41MDAyMyAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAwIDQuMzkyNDksMi43Nzc2IDkuOTk5ODk2LDkuOTk5ODk2IDAgMCAxIDIuMzM0NzQsLTQuNDY0MzIgOS45OTk4OTYsOS45OTk4OTYgMCAwIDEgNy40MTUwNSwtMy4zMTM1IDkuOTk5ODk2LDkuOTk5ODk2IDAgMCAxIDcuNDEwNCwzLjMxNjA4IDkuOTk5ODk2LDkuOTk5ODk2IDAgMCAxIDIuMzE0NTksNC40MjYwOSA5Ljk5OTg5Niw5Ljk5OTg5NiAwIDAgMSAwLjI3NDkyLDIuMjU3NzQgOS45OTk4OTYsOS45OTk4OTYgMCAwIDEgLTkuOTk5OTEsOS45OTk5MSA5Ljk5OTg5Niw5Ljk5OTg5NiAwIDAgMSAtOS45OTk5LC05Ljk5OTM5IGggLTUuMDAwMjEgYSAxNS4wMDAwMDEsMTUuMDAwMDAxIDAgMCAwIDE1LjAwMDExLDE0Ljk5OTYgMTUuMDAwMDAxLDE1LjAwMDAwMSAwIDAgMCAxNS4wMDAxMiwtMTUuMDAwMTIgMTUuMDAwMDAxLDE1LjAwMDAwMSAwIDAgMCAtMC44NTc4MywtNC45OTk2OSAxNS4wMDAwMDEsMTUuMDAwMDAxIDAgMCAwIC0yLjUzODM0LC00LjQ0OTg2IDE1LjAwMDAwMSwxNS4wMDAwMDEgMCAwIDAgLTMuNzU4NDMsLTMuMzMxMDYgMTUuMDAwMDAxLDE1LjAwMDAwMSAwIDAgMCAtNy44NDU1MiwtMi4yMTk1MSA3LjUwMDAwMDUsNy41MDAwMDA1IDAgMCAxIC03LjQ5OTgsLTcuNDk5OCA3LjUwMDAwMDUsNy41MDAwMDA1IDAgMCAxIDcuNDk5OCwtNy41MDAzMiA3LjUwMDAwMDUsNy41MDAwMDA1IDAgMCAxIDcuNTAwMzIsNy41MDAzMiBoIDQuOTk5NyBhIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgLTEyLjUwMDAyLC0xMi41MDAwMSAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIC0xMi41MDAwMSwxMi41MDAwMSAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIDQuNjQzMTMsOS43MjI0MSAxNS4wMDAwMDEsMTUuMDAwMDAxIDAgMCAwIC0zLjc0NzA2LDMuMzI3NDQgMTcuNSwxNy41IDAgMCAxIC01Ljg5NTc2LC0xMy4wNDk4NSAxNy41LDE3LjUgMCAwIDEgMTcuNDk5NywtMTcuNTAwMjIgMTcuNSwxNy41IDAgMCAxIDE0LjYzMDEyLDcuODk2NjcgbCAzLjU5MzA2LC0zLjU5MzA2IGEgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAtMTguMjIzMTgsLTkuMzAzMzEgeiIKICAgICAgICAgICBzdHlsZT0iZmlsbDojMDAwMDAwO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lO3N0cm9rZS13aWR0aDowLjA1MjkxNjc7c3Ryb2tlLWxpbmVjYXA6c3F1YXJlO3N0cm9rZS1saW5lam9pbjpyb3VuZDtzdHJva2UtbWl0ZXJsaW1pdDowO3BhaW50LW9yZGVyOnN0cm9rZSBtYXJrZXJzIGZpbGwiCiAgICAgICAgICAgaWQ9InBhdGg1Ny05IiAvPjxjaXJjbGUKICAgICAgICAgICBzdHlsZT0iZmlsbDojMDAwMDAwO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lO3N0cm9rZS13aWR0aDowLjA1MjkxNjc7c3Ryb2tlLWxpbmVjYXA6c3F1YXJlO3N0cm9rZS1saW5lam9pbjpyb3VuZDtzdHJva2UtbWl0ZXJsaW1pdDowO3N0cm9rZS1vcGFjaXR5OjE7cGFpbnQtb3JkZXI6c3Ryb2tlIG1hcmtlcnMgZmlsbCIKICAgICAgICAgICBpZD0icGF0aDQ2LTIiCiAgICAgICAgICAgY3g9IjE1Ny40OTk4IgogICAgICAgICAgIGN5PSIzODUuMDAwMjciCiAgICAgICAgICAgcj0iNC45OTk5OTk1IiAvPjwvZz48cGF0aAogICAgICAgICBkPSJtIDEyMjMuMDcxMiw0MTAuMDAwMDMgdiA2LjkzNzU2IDEuMTU4MDcgMjAuNjY0MzcgYSAyMi41LDIyLjUgMCAwIDAgLTEwLjAxMjksMTguNzE3MjEgMjIuNSwyMi41IDAgMCAwIDMuODU5OCwxMi42MDE4MSBsIDQuMTYwNCwtMi43NzM0NyBhIDE3LjUsMTcuNTAwMDAyIDAgMCAxIC0zLjAyMDUsLTkuODI4MzQgMTcuNSwxNy41MDAwMDIgMCAwIDEgNS4wMTMyLC0xMi4yNjE3OSAxNy41LDE3LjUwMDAwMiAwIDAgMSAwLjE0MzEsLTAuMTI5NyAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAwIC0wLjE0MzEsMS42MTM4NSB2IDEuNTU0NDMgYSAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAwIDMuMzgyMiwxMS4xMDgzNiAyMi41MDAwMDIsMjIuNTAwMDAyIDAgMCAwIDE5LjEwNDgsMTAuNjE0MzQgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAyLjM4NTQsLTAuMTM4NDkgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCA3LjcxODMsLTIuMjU3MjMgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAyLjM0ODcsLTEuMzY0MjUgbCAtMS4wNDIzLC0xLjgyMzY2IC0xLjQ0NTksLTIuNTMwMDggYSAxNy41LDE3LjUgMCAwIDEgLTMuNjcsMS45MzczNSAxNy41LDE3LjUgMCAwIDEgLTYuMjk0MiwxLjE3NjY3IDE3LjUsMTcuNSAwIDAgMSAtMTcuNDk3MiwtMTcuMTc1MTggMTcuNSwxNy41IDAgMCAxIDAsLTAuMzI1MDUgMTcuNSwxNy41IDAgMCAxIDAsLTAuMzI0NTIgdiAtNS40ODg1NiBhIDE3LjUsMTcuNTAwMDAyIDAgMCAxIDEuMjAzNiwtMC40OTg2NyAxNy41LDE3LjUwMDAwMiAwIDAgMSAzLjc5MywtMS4wMDg3MyB2IDcuMzIxIGEgMTIuNSwxMi41MDAwMDEgMCAwIDAgMTIuNTAwNiwxMi41MDAwMSAxMi41LDEyLjUwMDAwMSAwIDAgMCAzLjYxNzgsLTAuNTM1MzYgbCAtMi4yMDQ1LC00LjU5OTcyIGEgNy41LDcuNTAwMDAwNSAwIDAgMSAtMS40MTMzLDAuMTM0ODcgNy41LDcuNTAwMDAwNSAwIDAgMSAtNy41MDAzLC03LjQ5OTggdiAtNy4zMjEgYSAxNy41LDE3LjUwMDAwMiAwIDAgMSAzLjYwMzQsMC45MzEyMSAxNy41LDE3LjUwMDAwMiAwIDAgMSAyLjAxMzgsMC44ODU3MyBsIDEuMjMwNCwtMS45Njc4MyAxLjQyNTcsLTIuMjgxNTIgYSAyMi41LDIyLjUgMCAwIDAgLTUuMDEsLTEuOTgzMzQgMjIuNSwyMi41IDAgMCAwIC01Ljc2MjksLTAuNzYzMjYgMjIuNSwyMi41IDAgMCAwIC0yLjM3NTEsMC4xMjU1NyAyMi41LDIyLjUgMCAwIDAgLTUuMTIyMiwxLjE2MDE0IHYgLTIuOTMyMTIgLTUuODEyMDUgYSAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIDMuOTU5LDEuOTg2NDQgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAzLjUzNzcsMC41MTE2IHYgLTIuNjkzODkgLTIuMzE1MTEgYSA3LjQ5MTIzNDMsNy40OTEyMzQzIDAgMCAxIC03LjQ5MSwtNy40OTEwMSB2IC03LjUxNjg2IGggLTIuNDkwOCB6IgogICAgICAgICBzdHlsZT0iZmlsbDojMDAwMDAwO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lO3N0cm9rZS13aWR0aDowLjA0Njc5MTY7c3Ryb2tlLWxpbmVjYXA6c3F1YXJlO3N0cm9rZS1saW5lam9pbjpyb3VuZDtzdHJva2UtbWl0ZXJsaW1pdDowO3BhaW50LW9yZGVyOnN0cm9rZSBtYXJrZXJzIGZpbGwiCiAgICAgICAgIGlkPSJwYXRoNjMtMiIgLz48L2c+PC9nPjwvc3ZnPgo=",
+									"logoSvg": true,
+									"fit": "fit",
+									"iconColour": "primary"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "a7b229dd-a841-43e6-9d35-6a0fc5868b3d",
+						"type": "module",
+						"config": {
+							"name": "",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "picture",
+								"values": {
+									"iconPicture": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhLS0gQ3JlYXRlZCB3aXRoIElua3NjYXBlIChodHRwOi8vd3d3Lmlua3NjYXBlLm9yZy8pIC0tPgoKPHN2ZwogICB3aWR0aD0iMjEyLjI4Mjk0bW0iCiAgIGhlaWdodD0iNjcuNTAxNzMybW0iCiAgIHZpZXdCb3g9IjAgMCAyMTIuMjgyOTQgNjcuNTAxNzMzIgogICB2ZXJzaW9uPSIxLjEiCiAgIGlkPSJzdmcxIgogICBpbmtzY2FwZTp2ZXJzaW9uPSIxLjQuNCAoZGNhZjNlN2Q5ZSwgMjAyNi0wNS0wNSkiCiAgIHNvZGlwb2RpOmRvY25hbWU9Imdyb19sb2dvXzAxZi5zdmciCiAgIHhtbDpzcGFjZT0icHJlc2VydmUiCiAgIHhtbG5zOmlua3NjYXBlPSJodHRwOi8vd3d3Lmlua3NjYXBlLm9yZy9uYW1lc3BhY2VzL2lua3NjYXBlIgogICB4bWxuczpzb2RpcG9kaT0iaHR0cDovL3NvZGlwb2RpLnNvdXJjZWZvcmdlLm5ldC9EVEQvc29kaXBvZGktMC5kdGQiCiAgIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICAgeG1sbnM6c3ZnPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHNvZGlwb2RpOm5hbWVkdmlldwogICAgIGlkPSJuYW1lZHZpZXcxIgogICAgIHBhZ2Vjb2xvcj0iI2ZmZmZmZiIKICAgICBib3JkZXJjb2xvcj0iIzk5OTk5OSIKICAgICBib3JkZXJvcGFjaXR5PSIxIgogICAgIGlua3NjYXBlOnNob3dwYWdlc2hhZG93PSIyIgogICAgIGlua3NjYXBlOnBhZ2VvcGFjaXR5PSIwIgogICAgIGlua3NjYXBlOnBhZ2VjaGVja2VyYm9hcmQ9IjAiCiAgICAgaW5rc2NhcGU6ZGVza2NvbG9yPSIjZDFkMWQxIgogICAgIGlua3NjYXBlOmRvY3VtZW50LXVuaXRzPSJtbSIKICAgICBzaG93Z3VpZGVzPSJ0cnVlIgogICAgIGlua3NjYXBlOnpvb209IjAuMTc2Nzc2NyIKICAgICBpbmtzY2FwZTpjeD0iNDIwMC4yMTQzIgogICAgIGlua3NjYXBlOmN5PSIxOTEyLjAxNjciCiAgICAgaW5rc2NhcGU6d2luZG93LXdpZHRoPSIyNTYwIgogICAgIGlua3NjYXBlOndpbmRvdy1oZWlnaHQ9IjEzNjIiCiAgICAgaW5rc2NhcGU6d2luZG93LXg9IjAiCiAgICAgaW5rc2NhcGU6d2luZG93LXk9IjAiCiAgICAgaW5rc2NhcGU6d2luZG93LW1heGltaXplZD0iMSIKICAgICBpbmtzY2FwZTpjdXJyZW50LWxheWVyPSJsYXllcjEiCiAgICAgc2hvd2dyaWQ9InRydWUiPjxpbmtzY2FwZTpwYWdlCiAgICAgICB4PSIwIgogICAgICAgeT0iMCIKICAgICAgIHdpZHRoPSIyMTIuMjgyOTQiCiAgICAgICBoZWlnaHQ9IjY3LjUwMTczMiIKICAgICAgIGlkPSJwYWdlMSIKICAgICAgIG1hcmdpbj0iMCIKICAgICAgIGJsZWVkPSIwIiAvPjwvc29kaXBvZGk6bmFtZWR2aWV3PjxkZWZzCiAgICAgaWQ9ImRlZnMxIiAvPjxnCiAgICAgaW5rc2NhcGU6bGFiZWw9IkxheWVyIDEiCiAgICAgaW5rc2NhcGU6Z3JvdXBtb2RlPSJsYXllciIKICAgICBpZD0ibGF5ZXIxIgogICAgIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM0LjYyMDk2NCwtMjkzLjUyNzU5KSI+PGcKICAgICAgIGlkPSJnMjQtMiIKICAgICAgIHRyYW5zZm9ybT0ibWF0cml4KDEuMTIzNjAwNiwwLDAsMS4xMjM2MDA2LC02NDEuNDEwMTIsOTEuMzA5MjAzKSIKICAgICAgIGlua3NjYXBlOmV4cG9ydC1maWxlbmFtZT0iLi4vZGV2L2dyby9zdGF0aWMvZmFyZ19sb2dvX3doaXRlLnBuZyIKICAgICAgIGlua3NjYXBlOmV4cG9ydC14ZHBpPSI5NiIKICAgICAgIGlua3NjYXBlOmV4cG9ydC15ZHBpPSI5NiIKICAgICAgIHN0eWxlPSJmaWxsOiMwMDAwMDA7ZmlsbC1vcGFjaXR5OjEiPjxwYXRoCiAgICAgICAgIGQ9Im0gNzA2LjQ5OTksMTgwLjAwMDQ2IGEgMjIuNSwyMi41IDAgMCAwIC0yMi40OTk5MiwyMi40OTk5MiAyMi41LDIyLjUgMCAwIDAgMjAuMDkwMjUsMjIuMzcwMjEgdiAyLjE3NDU0IDAuOTkwNjQgYSAxMi40NTk4MTMsMTIuNDU5ODEzIDAgMCAwIDEuNDg4MjgsNS40Mjc1NyAxMi40NTk4MTMsMTIuNDU5ODEzIDAgMCAwIDEwLjk2MTYxLDYuNTM3MDcgMTIuNDU5ODEzLDEyLjQ1OTgxMyAwIDAgMCA3LjQ2MDAxLC0yLjQ3OTk1IDEyLjQ1OTgxMywxMi40NTk4MTMgMCAwIDAgNC45NzA3NSwtOS4xMjgxMiB2IC0xLjcwMzc4IC0yMy4wNDgyIC0yLjI4MDQ4IGEgMjIuNSwyMi41IDAgMCAwIC0wLjQyNTgxLC0zLjM1OTQ5IDIyLjUsMjIuNSAwIDAgMCAtNy45MDIzNiwtMTIuOTk5NzIgaCA4LjMwMzg4IHYgLTQuOTk4NjYgaCAtMjIuMTczODQgYSAyMi41LDIyLjUgMCAwIDAgLTAuMjcyODUsLTAuMDAyIHogbSAwLDUuMDAwMjEgYSAxNy41LDE3LjUwMDAwMiAwIDAgMSAxMGUtNCwwIGggMC4wOTQgYSAxNy41LDE3LjUwMDAwMiAwIDAgMSAxNy40MDUxNCwxNy40MjY4NCB2IDAuMTQ1NzMgYSAxNy41LDE3LjUwMDAwMiAwIDAgMSAtNS41NTIxMiwxMi42NzI2MSAxNy41LDE3LjUwMDAwMiAwIDAgMSAtOS40NDc0OSw0LjU3NDkyIHYgLTIuMTk5ODcgLTIuODczMjEgYSAxMi41LDEyLjUwMDAwMSAwIDAgMCA5Ljk5OTM5LC0xMi4yNDczMSAxMi41LDEyLjUwMDAwMSAwIDAgMCAtMTIuNTAwMDEsLTEyLjUwMDAyIDEyLjUsMTIuNTAwMDAxIDAgMCAwIC0xMi41MDAwMSwxMi41MDAwMiAxMi41LDEyLjUwMDAwMSAwIDAgMCAxMC4wOTAzNCwxMi4yNjU0IHYgNS4wNjc5MSBhIDE3LjUsMTcuNTAwMDAyIDAgMCAxIC0xNS4wOTAwMywtMTcuMzMzMzEgMTcuNSwxNy41MDAwMDIgMCAwIDEgMTcuNDk5NywtMTcuNDk5NzEgeiBtIDAsOS45OTk5MSBhIDcuNSw3LjUwMDAwMDUgMCAwIDEgNy41MDAzMiw3LjQ5OTggNy41LDcuNTAwMDAwNSAwIDAgMSAtNy41MDAzMiw3LjUwMDMxIDcuNSw3LjUwMDAwMDUgMCAwIDEgLTcuNDk5OCwtNy41MDAzMSA3LjUsNy41MDAwMDA1IDAgMCAxIDcuNDk5OCwtNy40OTk4IHogbSAxNy41MDAyMywyMS42NDE1NyB2IDAuOTE4MjkgOS45NzkyMyBhIDcuNSw3LjUgMCAwIDEgLTcuNDk5OCw3LjQ2MDUzIDcuNSw3LjUgMCAwIDEgLTcuNDk5ODEsLTcuNDI1OSA3LjUsNy41IDAgMCAxIC01LjFlLTQsLTAuMDczOSA3LjUsNy41IDAgMCAxIDUuMWUtNCwtMC4wNzQ0IHYgLTIuNTY1MjIgYSAyMi41LDIyLjUgMCAwIDAgMC41MDMzMywtMC4wNjIgMjIuNSwyMi41IDAgMCAwIDEwLjE5OTM4LC00LjA3OTg2IDIyLjUsMjIuNSAwIDAgMCAzLjgxNTI3LC0zLjUwMTA4IDIyLjUsMjIuNSAwIDAgMCAwLjQ4MTYzLC0wLjU3NTY3IHoiCiAgICAgICAgIHN0eWxlPSJmaWxsOiMwMDAwMDA7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOm5vbmU7c3Ryb2tlLXdpZHRoOjAuMDUyOTE2NztzdHJva2UtbGluZWNhcDpzcXVhcmU7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZS1taXRlcmxpbWl0OjA7cGFpbnQtb3JkZXI6c3Ryb2tlIG1hcmtlcnMgZmlsbCIKICAgICAgICAgaWQ9InBhdGgyNC02IiAvPjxnCiAgICAgICAgIGlkPSJnMTEtMSIKICAgICAgICAgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTUuMDAwMDk1NSkiCiAgICAgICAgIHN0eWxlPSJmaWxsOiMwMDAwMDA7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOm5vbmUiPjxwYXRoCiAgICAgICAgICAgZD0ibSA2MDIuNTI2NDYsMTk1LjAyNjU3IGEgMjIuNSwyMi41IDAgMCAwIC0yMi40OTk5MiwyMi40OTk5MiAyMi41LDIyLjUgMCAwIDAgMjIuNDk5OTIsMjIuNDk5OTEgMjIuNSwyMi41IDAgMCAwIDE3LjUwMDc0LC04LjM1OTE4IDIyLjUsMjIuNSAwIDAgMCAwLjQ5MjQ3LC0wLjYzMiAxMi40NTk4MTMsMTIuNDU5ODEzIDAgMCAwIDQuNTAyNTcsNi41MDgxMyAxMi40NTk4MTMsMTIuNDU5ODEzIDAgMCAwIDcuNDY0NjYsMi40ODM1NyAxMi40NTk4MTMsMTIuNDU5ODEzIDAgMCAwIDEuMDQyODMsLTAuMDQzNCB2IC01LjEwNTExIGEgNy40NjIzOTA0LDcuNDYyMzkwNCAwIDAgMSAtMS4wNDU0MSwwLjA3MzQgNy40NjIzOTA0LDcuNDYyMzkwNCAwIDAgMSAtNy40NjIwOCwtNy40NTQzMyB2IC05LjUzODk1IC0wLjM2NzQyIC0wLjQ5ODE2IEEgMjIuNSwyMi41IDAgMCAwIDYwMi41MjY0NiwxOTUuMDI2NiBaIG0gMCw1LjAwMDIxIGEgMTcuNTAwMDAyLDE3LjUgMCAwIDEgMTcuNTAwMjIsMTcuNDk5NzEgMTcuNTAwMDAyLDE3LjUgMCAwIDEgLTE3LjUwMDIyLDE3LjUwMDIyIDE3LjUwMDAwMiwxNy41IDAgMCAxIC0xNy40OTk3MSwtMTcuNTAwMjIgMTcuNTAwMDAyLDE3LjUgMCAwIDEgMTcuNDk5NzEsLTE3LjQ5OTcxIHoiCiAgICAgICAgICAgc3R5bGU9ImZpbGw6IzAwMDAwMDtmaWxsLW9wYWNpdHk6MTtzdHJva2U6bm9uZTtzdHJva2Utd2lkdGg6MC4wNTI5MTY3O3N0cm9rZS1saW5lY2FwOnNxdWFyZTtzdHJva2UtbGluZWpvaW46cm91bmQ7c3Ryb2tlLW1pdGVybGltaXQ6MDtwYWludC1vcmRlcjpzdHJva2UgbWFya2VycyBmaWxsIgogICAgICAgICAgIGlkPSJwYXRoMTAtOCIgLz48cGF0aAogICAgICAgICAgIGQ9Im0gNjAyLjUyNjQ2LDIwNS4wMjY0NyBhIDEyLjUwMDAwMSwxMi41IDAgMCAwIC0xMi41MDAwMiwxMi41MDAwMiAxMi41MDAwMDEsMTIuNSAwIDAgMCAxMi41MDAwMiwxMi41MDAwMSAxMi41MDAwMDEsMTIuNSAwIDAgMCAxMi41MDAwMSwtMTIuNTAwMDEgMTIuNTAwMDAxLDEyLjUgMCAwIDAgLTEyLjUwMDAxLC0xMi41MDAwMiB6IG0gMCw1LjAwMDIxIGEgNy41MDAwMDA1LDcuNSAwIDAgMSA3LjUwMDMxLDcuNDk5ODEgNy41MDAwMDA1LDcuNSAwIDAgMSAtNy41MDAzMSw3LjUwMDMxIDcuNTAwMDAwNSw3LjUgMCAwIDEgLTcuNDk5OCwtNy41MDAzMSA3LjUwMDAwMDUsNy41IDAgMCAxIDcuNDk5OCwtNy40OTk4MSB6IgogICAgICAgICAgIHN0eWxlPSJmaWxsOiMwMDAwMDA7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOm5vbmU7c3Ryb2tlLXdpZHRoOjAuMDUyOTE2NztzdHJva2UtbGluZWNhcDpzcXVhcmU7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZS1taXRlcmxpbWl0OjA7cGFpbnQtb3JkZXI6c3Ryb2tlIG1hcmtlcnMgZmlsbCIKICAgICAgICAgICBpZD0icGF0aDExLTciIC8+PC9nPjxwYXRoCiAgICAgICAgIGQ9Im0gNjU2LjQ5NzEsMTgwLjAyMzMxIGEgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAtMTkuMTA0MjYsMTAuNjE0MzQgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAtMy4zODIyMiwxMS4xMDgzNiB2IDEuNTU0NDMgMzYuNjk5NTcgaCA0Ljk4OTM2IHYgLTIzLjMzMDg4IC0xMy44MjEzOCBhIDE3LjUsMTcuNSAwIDAgMSAtMC4wMDMsLTAuMzI0NTIgMTcuNSwxNy41IDAgMCAxIDAuMDAzLC0wLjMyNTA1IDE3LjUsMTcuNSAwIDAgMSAxNy40OTcxMiwtMTcuMTc1MTggMTcuNSwxNy41IDAgMCAxIDE3LjUwMDIyLDE3LjUwMDIzIDE3LjUsMTcuNSAwIDAgMSAtOS40NDA3NiwxNS41MzM0MSAxNy41LDE3LjUgMCAwIDEgLTguMDU5NDYsMS45NjYyOSAxNy41LDE3LjUgMCAwIDEgLTcuNTI2NjcsLTEuNzAxMTkgdiAtMC44MDcxOCAtNS4wMTE1OCBhIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgNy41MjY2NywyLjUyMDI2IDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgMTIuNTAwMDEsLTEyLjUwMDAxIDEyLjUwMDAwMSwxMi41MDAwMDEgMCAwIDAgLTEyLjUwMDAxLC0xMi41MDAwMiAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIC0xMi41MDAwMSwxMi41MDAwMiAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIDAuMDA1LDAuMzM1ODkgaCAtMC4wNzc1IHYgMTEuODM2NDkgNi40ODY5NCA2LjM2MTg5IDAuMDEgYSAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIDQuNjAzODYsOS42ODU3MSAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIDcuODk2MTYsMi44MDk2NSAxMi41MDAwMDEsMTIuNTAwMDAxIDAgMCAwIDguODYxOTksLTMuNjg0NTMgbCAtMy41NDYwNCwtMy41NDYwNCBhIDcuNDg1NDg1MSw3LjQ4NTQ4NTEgMCAwIDEgLTUuMzAxNDgsMi4yMDE0MiA3LjQ4NTQ4NTEsNy40ODU0ODUxIDAgMCAxIC03LjQ2ODI4LC02Ljk3MTY3IDcuNDg1NDg1MSw3LjQ4NTQ4NTEgMCAwIDEgLTAuMDE3NiwtMC41MTM2NiA3LjQ4NTQ4NTEsNy40ODU0ODUxIDAgMCAxIDAuMDE3NiwtMC41MTM2NyB2IC0yLjAwMjk4IC0xLjI5MTM5IGEgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAwLjg2MjQ4LDAuMjg2MjkgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCA2LjIwNDc5LDEuMDA1MSBoIDAuOTE4OCBhIDIyLjUwMDAwMiwyMi41MDAwMDIgMCAwIDAgNi4xMDQwMiwtMC45NzQxIDIyLjUwMDAwMiwyMi41MDAwMDIgMCAwIDAgNC41NjUxLC0yLjAwNzExIDIyLjUwMDAwMiwyMi41MDAwMDIgMCAwIDAgMy4wMDgwOSwtMi4wMDk3IDIyLjUwMDAwMiwyMi41MDAwMDIgMCAwIDAgOC4zNjMzMSwtMTcuNTA0MzUgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAtMjIuNDk5OTIsLTIyLjQ5OTkyIHogbSAwLDE0Ljk5OTYgYSA3LjUwMDAwMDUsNy41MDAwMDA1IDAgMCAxIDcuNDk5OCw3LjUwMDMyIDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgLTcuNDk5OCw3LjQ5OTggNy41MDAwMDA1LDcuNTAwMDAwNSAwIDAgMSAtNy40OTk4LC03LjQ5OTggNy41MDAwMDA1LDcuNTAwMDAwNSAwIDAgMSA3LjQ5OTgsLTcuNTAwMzIgeiIKICAgICAgICAgc3R5bGU9ImZpbGw6IzAwMDAwMDtmaWxsLW9wYWNpdHk6MTtzdHJva2U6bm9uZTtzdHJva2Utd2lkdGg6MC4wNjYyMzQ4O3N0cm9rZS1saW5lY2FwOnNxdWFyZTtzdHJva2UtbGluZWpvaW46cm91bmQ7c3Ryb2tlLW1pdGVybGltaXQ6MDtwYWludC1vcmRlcjpzdHJva2UgbWFya2VycyBmaWxsIgogICAgICAgICBpZD0icGF0aDIzLTkiIC8+PHBhdGgKICAgICAgICAgZD0ibSA1NjIuNTI2MzksMTc5Ljk3MzUxIGEgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAtMTkuMTA0MjYsMTAuNjE0MzQgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAtMy4zODIyMywxMS4xMDgzNyB2IDEuNTU0NDIgMjQuNDE1NTcgMi42Njc1MyA5LjYxNjQ3IGggMi44MDUgMi4xODQzNiB2IC05LjkzNTgzIGEgMTcuNSwxNy41MDAwMDIgMCAwIDEgLTAuMDI5NCwtMS4wMTQ0IDE3LjUsMTcuNTAwMDAyIDAgMCAxIDAuMDI5NCwtMS4wMTQ5MyAxNy41LDE3LjUwMDAwMiAwIDAgMSAyLjgyNTY3LC04LjUxMTExIDE3LjUsMTcuNTAwMDAyIDAgMCAxIDMuMjc5OSwtMy43NTQyOSAxNy41LDE3LjUwMDAwMiAwIDAgMSA0LjUzOTI2LC0yLjgxOTk4IDE3LjUsMTcuNTAwMDAyIDAgMCAxIDYuODI1OTQsLTEuMzk5OTIgdiAtMS41MjYgLTMuNDczNjkgYSAyMi41LDIyLjUgMCAwIDAgLTUuNzU2NzUsMC43NDg3OSA3LjUwMDAwMDUsNy41MDAwMDA1IDAgMCAxIC0xLjcxNjY5LC00Ljc3NTQyIDcuNTAwMDAwNSw3LjUwMDAwMDUgMCAwIDEgNy40OTk4LC03LjQ5OTggNy41MDAwMDA1LDcuNTAwMDAwNSAwIDAgMSA3LjI1ODQ3LDUuNjEyMDYgbCA0LjI3MjYxLC0yLjkzNzgxIGEgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAtMTEuNTMxMDgsLTcuNjc0NDYgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAtMTIuNTAwMDEsMTIuNTAwMDEgMTIuNTAwMDAxLDEyLjUwMDAwMSAwIDAgMCAxLjkxOTI2LDYuNjU1OTIgMjIuNSwyMi41IDAgMCAwIC00LjEyOTQ3LDIuODIzMDkgMjIuNSwyMi41IDAgMCAwIC0yLjc4NjkxLDIuODY5NTkgdiAtMTIuMDIzNTYgYSAxNy41LDE3LjUgMCAwIDEgLTAuMDAzLC0wLjMyNTA0IDE3LjUsMTcuNSAwIDAgMSAwLjAwMywtMC4zMjQ1MyAxNy41LDE3LjUgMCAwIDEgMTcuNDk3MTMsLTE3LjE3NTE4IDE3LjUsMTcuNSAwIDAgMSAxMi4zNzQ0NCw1LjEyNTI3IGwgMy41MzU3LC0zLjUzNTE4IGEgMjIuNTAwMDAyLDIyLjUwMDAwMiAwIDAgMCAtMTUuOTEwMTQsLTYuNTkwMyB6IgogICAgICAgICBzdHlsZT0iZmlsbDojMDAwMDAwO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lO3N0cm9rZS13aWR0aDowLjA0Njc5MTY7c3Ryb2tlLWxpbmVjYXA6c3F1YXJlO3N0cm9rZS1saW5lam9pbjpyb3VuZDtzdHJva2UtbWl0ZXJsaW1pdDowO3N0cm9rZS1vcGFjaXR5OjE7cGFpbnQtb3JkZXI6c3Ryb2tlIG1hcmtlcnMgZmlsbCIKICAgICAgICAgaWQ9InBhdGg5LTIiIC8+PHBhdGgKICAgICAgICAgZD0ibSA2MjcuODI2NzksMjA1LjgxNDgzIGEgMzIuNTAwMDA0LDMyLjUwMDAwNCAwIDAgMCAtMzAuMzI2ODMsLTIwLjgxNDc1IDMyLjUwMDAwNCwzMi41MDAwMDQgMCAwIDAgLTEzLjk4MzY0LDMuMTYyMDggbCAyLjAzMTkyLDQuNTcwNzggYSAyNy41LDI3LjUgMCAwIDEgMTEuOTUxNzIsLTIuNzMzMTcgMjcuNSwyNy41IDAgMCAxIDI1LjY0NDk1LDE3LjU3MTAyIHoiCiAgICAgICAgIHN0eWxlPSJmaWxsOiMwMDAwMDA7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlLXdpZHRoOjAuMDUyOTE2NztzdHJva2UtbGluZWNhcDpzcXVhcmU7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZS1taXRlcmxpbWl0OjA7cGFpbnQtb3JkZXI6c3Ryb2tlIG1hcmtlcnMgZmlsbCIKICAgICAgICAgaWQ9InBhdGgxOS0wIiAvPjwvZz48L2c+PC9zdmc+Cg==",
+									"logoSvg": true,
+									"fit": "fit",
+									"iconColour": "primary"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "6ed25e91-4acc-4449-9ebe-6038919d9c2f",
+						"type": "module",
+						"config": {
+							"name": "form\nSwedish for shape. Draw lines, curves and shapes from dot to dot on a grid, and fill them with colour. Mirror as you draw for symmetrical shapes, and export the result as SVG or PNG.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "form\nSwedish for shape. Draw lines, curves and shapes from dot to dot on a grid, and fill them with colour. Mirror as you draw for symmetrical shapes, and export the result as SVG or PNG.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "8549aa8d-753f-4362-9ba4-acc21edcb18d",
+						"type": "module",
+						"config": {
+							"name": "bord\nSwedish for table. A big board to pin things on: paste or drop links, notes with bullet points, post-its and pictures. Connect them with strings and arrows, draw with a pen, and keep several boards as tabs.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "bord\nSwedish for table. A big board to pin things on: paste or drop links, notes with bullet points, post-its and pictures. Connect them with strings and arrows, draw with a pen, and keep several boards as tabs.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "e3041089-b651-4930-8630-d207530ab9e3",
+						"type": "module",
+						"config": {
+							"name": "färg\nSwedish for colour. Make colour palettes: generate new ones, lock the colours you like and try filters on the rest, or pick colours from a photo. Check that text is readable on them, then save, export, or use a palette for gro itself.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "färg\nSwedish for colour. Make colour palettes: generate new ones, lock the colours you like and try filters on the rest, or pick colours from a photo. Check that text is readable on them, then save, export, or use a palette for gro itself.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "3e68386c-0364-40c7-8d4c-4f09b10ac605",
+						"type": "module",
+						"config": {
+							"name": "stil\nSwedish for style. Quick helpers for design: aspect ratios, px to rem, a type scale, and two fonts side by side. Make CSS shadows, easing curves and animations, and copy them as CSS or as a prompt for an AI.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "stil\nSwedish for style. Quick helpers for design: aspect ratios, px to rem, a type scale, and two fonts side by side. Make CSS shadows, easing curves and animations, and copy them as CSS or as a prompt for an AI.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "1ddb78ee-f64f-4989-9acc-4131de17c45d",
+						"type": "module",
+						"config": {
+							"name": "About",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "About",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"align": "center",
+									"valign": "bottom",
+									"case": "upper"
+								}
+							},
+							"edited": false
+						},
+						"look": {
+							"background": "none"
+						}
+					},
+					{
+						"id": "17132a6b-7769-4570-9f22-277a451cefe4",
+						"type": "module",
+						"config": {
+							"name": "Tips",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "Tips",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"align": "center",
+									"valign": "bottom",
+									"case": "upper"
+								}
+							},
+							"edited": false
+						},
+						"look": {
+							"background": "none"
+						}
+					},
+					{
+						"id": "6199d190-0411-49d9-8486-a57da07f360b",
+						"type": "module",
+						"config": {
+							"name": "*==Alt+G to get back to Guides & Tips==*",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "*==Alt+G to get back to Guides & Tips==*",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"align": "right",
+									"valign": "bottom",
+									"wrap": true,
+									"weight": "regular",
+									"spacing": 0
+								}
+							},
+							"edited": false
+						},
+						"look": {
+							"background": "none"
+						}
+					},
+					{
+						"id": "c7c53e9b-0530-427f-82a7-10b6abb3efde",
+						"type": "module",
+						"config": {
+							"name": "SITE TO bord\nAdd any site to your board by clicking on the extension in the top bar or right-click anywhere in the site and choose bord - landing.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "SITE TO bord\nAdd any site to your board by clicking on the extension in the top bar or right-click anywhere in the site and choose bord - landing.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					},
+					{
+						"id": "163475f8-7b8e-48ed-be4b-815a510e786f",
+						"type": "module",
+						"config": {
+							"name": "NOTE TO bord\nAdd you note from the Note module by drag and drop it into bord.",
+							"code": {
+								"html": "",
+								"css": "",
+								"js": ""
+							},
+							"simple": {
+								"template": "header",
+								"values": {
+									"text": "NOTE TO bord\nAdd you note from the Note module by drag and drop it into bord.",
+									"sizeMode": "fixed",
+									"textSize": 14,
+									"valign": "top",
+									"wrap": true,
+									"weight": "regular"
+								}
+							},
+							"edited": false
+						}
+					}
+				],
+				"layouts": {
+					"lg": [
+						{
+							"moduleId": "c61c0e22-b2fc-4add-b5bb-fe4a849e8417",
+							"x": 1,
+							"y": 12,
+							"w": 10,
+							"h": 5
+						},
+						{
+							"moduleId": "807b63f7-27d6-4a8a-b740-67d91023fc81",
+							"x": 11,
+							"y": 9,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "0b71dc13-2aae-47db-af1b-84321e32457a",
+							"x": 1,
+							"y": 0,
+							"w": 6,
+							"h": 6
+						},
+						{
+							"moduleId": "bcbe0a12-d73b-4819-80af-42f7230e12f9",
+							"x": 11,
+							"y": 12,
+							"w": 10,
+							"h": 5
+						},
+						{
+							"moduleId": "8c153a40-2214-47d6-a1b7-2d1008d6062c",
+							"x": 21,
+							"y": 12,
+							"w": 10,
+							"h": 6
+						},
+						{
+							"moduleId": "7ea4df2e-056c-4f33-980e-a875fe756bf2",
+							"x": 1,
+							"y": 17,
+							"w": 10,
+							"h": 7
+						},
+						{
+							"moduleId": "3d68b204-0e41-4681-b0bb-6ce615d1a329",
+							"x": 21,
+							"y": 18,
+							"w": 10,
+							"h": 6
+						},
+						{
+							"moduleId": "5e983161-d392-4a11-8eec-f67e21b764a6",
+							"x": 11,
+							"y": 17,
+							"w": 10,
+							"h": 5
+						},
+						{
+							"moduleId": "e6bfafe0-d1ad-4f6a-85e8-b973c4b6efae",
+							"x": 1,
+							"y": 24,
+							"w": 10,
+							"h": 4
+						},
+						{
+							"moduleId": "5f2098fd-9269-4bc3-8e5d-d08978169f9c",
+							"x": 11,
+							"y": 22,
+							"w": 10,
+							"h": 4
+						},
+						{
+							"moduleId": "f7f92f10-0687-4342-90a2-1d459f1a8044",
+							"x": 21,
+							"y": 38,
+							"w": 10,
+							"h": 4
+						},
+						{
+							"moduleId": "9604f7b4-4a6c-45a5-b9c1-47d02144fbe2",
+							"x": 11,
+							"y": 41,
+							"w": 10,
+							"h": 4
+						},
+						{
+							"moduleId": "cc01fec0-a427-4374-af75-67254754b4f8",
+							"x": 3,
+							"y": 88,
+							"w": 26,
+							"h": 16
+						},
+						{
+							"moduleId": "6e7dc175-2367-4a72-9fbd-ba3562631657",
+							"x": 8,
+							"y": 0,
+							"w": 23,
+							"h": 6
+						},
+						{
+							"moduleId": "9da45a89-1fd1-4e49-8151-b04ea318eb12",
+							"x": 11,
+							"y": 38,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "d057f7cd-6e1f-4b87-a4f2-1a1b61dd5b9c",
+							"x": 1,
+							"y": 32,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "8330ef48-10c4-4776-8d4f-8f96fb1d9971",
+							"x": 11,
+							"y": 32,
+							"w": 10,
+							"h": 6
+						},
+						{
+							"moduleId": "821bbbae-edab-4560-9488-b180a93e43db",
+							"x": 1,
+							"y": 35,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "2f06c780-7e5e-4160-801c-1857ebe047c4",
+							"x": 1,
+							"y": 38,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "77e534a0-7dce-4b70-96cc-c68b68181a8c",
+							"x": 1,
+							"y": 44,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "88279b72-a26f-4cbc-bf88-4d2ab5b2a9e4",
+							"x": 1,
+							"y": 50,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "181b675b-abc0-44b0-ba06-5f1059fe670e",
+							"x": 21,
+							"y": 35,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "ed210de9-9abe-4d45-8f11-15b4c2741b04",
+							"x": 1,
+							"y": 41,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "75d81920-50ec-4c00-a424-1d22c284edba",
+							"x": 11,
+							"y": 45,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "64258c9c-3b0b-49b6-b25b-41bebcfdb096",
+							"x": 21,
+							"y": 32,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "d8d2c267-7272-47dd-8d16-3443f7f83fd3",
+							"x": 21,
+							"y": 42,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "bff7469d-4640-4dc5-b329-ff5b141a91a2",
+							"x": 1,
+							"y": 47,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "9621ff1f-10f1-4205-8eb3-d98bf1ce3f14",
+							"x": 11,
+							"y": 48,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "30c93206-2975-4fa4-9ae4-7a3789c60328",
+							"x": 21,
+							"y": 45,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "f031ed5f-73a0-4e18-89a9-e33641c1dd64",
+							"x": 11,
+							"y": 58,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "b03f21f3-a0ae-46cd-9aa7-284b76ae3207",
+							"x": 1,
+							"y": 61,
+							"w": 15,
+							"h": 5,
+							"ok": true
+						},
+						{
+							"moduleId": "205c8c42-5162-4291-823e-1f314a451fd7",
+							"x": 16,
+							"y": 61,
+							"w": 15,
+							"h": 5
+						},
+						{
+							"moduleId": "5da56fd7-51ec-4107-a169-6219d65dea7c",
+							"x": 16,
+							"y": 72,
+							"w": 15,
+							"h": 5
+						},
+						{
+							"moduleId": "a7b229dd-a841-43e6-9d35-6a0fc5868b3d",
+							"x": 1,
+							"y": 72,
+							"w": 15,
+							"h": 5
+						},
+						{
+							"moduleId": "6ed25e91-4acc-4449-9ebe-6038919d9c2f",
+							"x": 1,
+							"y": 66,
+							"w": 15,
+							"h": 4
+						},
+						{
+							"moduleId": "8549aa8d-753f-4362-9ba4-acc21edcb18d",
+							"x": 16,
+							"y": 66,
+							"w": 15,
+							"h": 4
+						},
+						{
+							"moduleId": "e3041089-b651-4930-8630-d207530ab9e3",
+							"x": 1,
+							"y": 77,
+							"w": 15,
+							"h": 5
+						},
+						{
+							"moduleId": "3e68386c-0364-40c7-8d4c-4f09b10ac605",
+							"x": 16,
+							"y": 77,
+							"w": 15,
+							"h": 5
+						},
+						{
+							"moduleId": "1ddb78ee-f64f-4989-9acc-4131de17c45d",
+							"x": 9,
+							"y": 85,
+							"w": 14,
+							"h": 3
+						},
+						{
+							"moduleId": "17132a6b-7769-4570-9f22-277a451cefe4",
+							"x": 11,
+							"y": 29,
+							"w": 10,
+							"h": 3
+						},
+						{
+							"moduleId": "6199d190-0411-49d9-8486-a57da07f360b",
+							"x": 21,
+							"y": 6,
+							"w": 10,
+							"h": 1
+						},
+						{
+							"moduleId": "c7c53e9b-0530-427f-82a7-10b6abb3efde",
+							"x": 11,
+							"y": 51,
+							"w": 10,
+							"h": 4
+						},
+						{
+							"moduleId": "163475f8-7b8e-48ed-be4b-815a510e786f",
+							"x": 21,
+							"y": 48,
+							"w": 10,
+							"h": 3
+						}
+					],
+					"md": [],
+					"sm": []
+				},
+				"groups": [
+					{
+						"id": "9bc6bc6c-cbe4-45c6-9ed6-b8c31b44b758",
+						"memberIds": [
+							"9621ff1f-10f1-4205-8eb3-d98bf1ce3f14",
+							"163475f8-7b8e-48ed-be4b-815a510e786f"
+						]
+					}
+				],
+				"arrange": "free"
+			},
+			"look": {
+				"hidden": true
+			}
+		}
+	],
+	"layouts": {
+		"lg": [
+			{
+				"moduleId": "1eaabea2-df66-48dd-b33a-c622c3b7a931",
+				"x": 14,
+				"y": 0,
+				"w": 20,
+				"h": 4
+			},
+			{
+				"moduleId": "f8a12d7c-6e8a-411a-82aa-f628bc4f4467",
+				"x": 14,
+				"y": 13,
+				"w": 20,
+				"h": 5
+			},
+			{
+				"moduleId": "5ee42f30-9911-4eda-9fe2-ec0549339f2c",
+				"x": 14,
+				"y": 4,
+				"w": 20,
+				"h": 8
+			},
+			{
+				"moduleId": "65772eed-bc6c-4756-8bb7-3f74030619ba",
+				"x": 44,
+				"y": 2,
+				"w": 2,
+				"h": 2
+			},
+			{
+				"moduleId": "4db19317-6857-4689-85c1-4d18bbfdc1d4",
+				"x": 23,
+				"y": 19,
+				"w": 2,
+				"h": 2
+			}
+		],
+		"md": [
+			{
+				"moduleId": "1eaabea2-df66-48dd-b33a-c622c3b7a931",
+				"x": 5,
+				"y": 0,
+				"w": 14,
+				"h": 3
+			},
+			{
+				"moduleId": "65772eed-bc6c-4756-8bb7-3f74030619ba",
+				"x": 21,
+				"y": 1,
+				"w": 2,
+				"h": 2
+			},
+			{
+				"moduleId": "5ee42f30-9911-4eda-9fe2-ec0549339f2c",
+				"x": 2,
+				"y": 3,
+				"w": 20,
+				"h": 8
+			},
+			{
+				"moduleId": "f8a12d7c-6e8a-411a-82aa-f628bc4f4467",
+				"x": 2,
+				"y": 12,
+				"w": 20,
+				"h": 5
+			},
+			{
+				"moduleId": "4db19317-6857-4689-85c1-4d18bbfdc1d4",
+				"x": 11,
+				"y": 18,
+				"w": 2,
+				"h": 2
+			}
+		],
+		"sm": [
+			{
+				"moduleId": "1eaabea2-df66-48dd-b33a-c622c3b7a931",
+				"x": 0,
+				"y": 0,
+				"w": 12,
+				"h": 5
+			},
+			{
+				"moduleId": "5ee42f30-9911-4eda-9fe2-ec0549339f2c",
+				"x": 0,
+				"y": 5,
+				"w": 12,
+				"h": 10
+			},
+			{
+				"moduleId": "f8a12d7c-6e8a-411a-82aa-f628bc4f4467",
+				"x": 0,
+				"y": 15,
+				"w": 12,
+				"h": 7
+			},
+			{
+				"moduleId": "4db19317-6857-4689-85c1-4d18bbfdc1d4",
+				"x": 0,
+				"y": 22,
+				"w": 4,
+				"h": 4
+			},
+			{
+				"moduleId": "65772eed-bc6c-4756-8bb7-3f74030619ba",
+				"x": 4,
+				"y": 22,
+				"w": 4,
+				"h": 4
+			}
+		]
+	},
+	"groups": []
+}

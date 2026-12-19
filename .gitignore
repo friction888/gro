@@ -1,0 +1,29 @@
+node_modules
+/build
+/.svelte-kit
+/data
+/test-results
+/playwright-report
+.env
+.env.*
+!.env.example
+
+# The browser extension as downloaded from Settings (with this gro's address in it), if kept here
+/gro-extension/
+/gro-extension.zip
+
+# The owner's own dashboard exports: private, never committed
+backup.json
+gro-*.json
+*backup*.json
+gro-extension-firefox.zip
+
+# Working notes and original pictures, on the owner's computer only
+/CLAUDE.md
+/CLAUDE.local.md
+/.claude/
+/TODO.md
+/docs/mockups/
+/docs/reviews/
+/docs/TOKEN-AUDIT.md
+/screenshot*.png

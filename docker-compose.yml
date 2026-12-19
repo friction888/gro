@@ -1,0 +1,25 @@
+services:
+  gro:
+    # The ready-made image of gro's latest release (`docker compose pull` fetches a newer one); `build: .` makes it
+    # from this folder instead, with `docker compose up -d --build` (also used before the first release exists).
+    image: ghcr.io/friction888/gro:latest
+    build: .
+    ports:
+      # 4760: G-R-O on a phone keypad, away from the ports other programs usually take (3000, 8080…)
+      - "4760:4760"
+    volumes:
+      - ./data:/app/data
+      # The server's own numbers, read only, for the System, Disk and Network Monitor modules: without these they
+      # show the container's numbers instead of the server's (src/lib/server/system.ts). Only what gro reads, not
+      # the whole disk (security review #7).
+      - /proc:/host/proc:ro
+      - /sys:/host/sys:ro
+      - /etc/hostname:/host/etc/hostname:ro
+      # Each further disk for the Disk Monitor, at the same path under /host (the main disk needs no line):
+      # - /mnt/data:/host/mnt/data:ro
+    environment:
+      - HOST_ROOT=/host
+    # So gro can reach programs on this computer, like Ollama for Ask: http://host.docker.internal:11434
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
